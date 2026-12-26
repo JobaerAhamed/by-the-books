@@ -9,8 +9,8 @@ import { unzip } from './zip.ts';
 
 const same = (a: string[], b: string[]) => a.length === b.length && [...a].sort().join('\n') === [...b].sort().join('\n');
 
-/** Returns every problem found with `dist/` against the built collection in `root`. `extra` are the plugin packages it should also hold. */
-export function checkArchives(root: string, extra: ReadonlyMap<string, Buffer> = new Map()): string[] {
+/** Returns every problem found with `dist/` against the built collection in `root`. */
+export function checkArchives(root: string): string[] {
   const problems: string[] = [];
   const dist = path.join(root, 'dist');
   const collection = loadCollection(root);
@@ -24,15 +24,14 @@ export function checkArchives(root: string, extra: ReadonlyMap<string, Buffer> =
       .split('\n')
       .map((line) => [line.slice(66), line.slice(0, 64)]),
   );
-  if (!same([...sums.keys()], [...skillZips, allZip, ...extra.keys()])) problems.push('SHA256SUMS does not list exactly one archive per skill and the collection');
-  if (!same(fs.readdirSync(dist), [...skillZips, allZip, ...extra.keys(), 'SHA256SUMS'])) problems.push('dist/ does not hold exactly the listed archives');
+  if (!same([...sums.keys()], [...skillZips, allZip])) problems.push('SHA256SUMS does not list exactly one archive per skill and the collection');
+  if (!same(fs.readdirSync(dist), [...skillZips, allZip, 'SHA256SUMS'])) problems.push('dist/ does not hold exactly the listed archives');
   for (const [name, sum] of sums) {
     const file = path.join(dist, path.basename(name));
     if (!fs.existsSync(file)) problems.push(`${name}: listed and missing`);
     else if (crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex') !== sum) problems.push(`${name}: checksum differs`);
   }
   if (problems.length) return problems;
-  for (const [name, bytes] of extra) if (!fs.readFileSync(path.join(dist, name)).equals(bytes)) problems.push(`${name}: differs from the built skills`);
 
   const wanted = (name: string) => [...collection.skills.get(name)!.files, 'LICENSE'].map((f) => `${name}/${f}`);
   const all = unzip(fs.readFileSync(path.join(dist, allZip)));

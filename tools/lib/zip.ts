@@ -70,37 +70,8 @@ export function unzip(archive: Buffer): Map<string, string> {
   return out;
 }
 
-/** The same for npm, which only takes a gzipped tar. Stored rather than compressed, for the reason above. */
-export function tgz(files: ReadonlyMap<string, string>): Buffer {
-  const blocks: Buffer[] = [];
-  for (const name of [...files.keys()].sort()) {
-    const data = Buffer.from(files.get(name)!, 'utf8');
-    if (Buffer.byteLength(name) > 100) throw new Error(`archive entry name is over 100 bytes: ${name}`);
-    const head = Buffer.alloc(512);
-    head.write(name, 0);
-    head.write('0000644\0', 100);
-    head.write('0000000\0', 108);
-    head.write('0000000\0', 116);
-    head.write(`${data.length.toString(8).padStart(11, '0')}\0`, 124);
-    head.write('00000000000\0', 136);
-    head.write('        0', 148);
-    head.write('ustar\u000000', 257);
-    head.write(
-      `${head
-        .reduce((sum, byte) => sum + byte, 0)
-        .toString(8)
-        .padStart(6, '0')}\0 `,
-      148,
-    );
-    blocks.push(head, data, Buffer.alloc((512 - (data.length % 512)) % 512));
-  }
-  const packed = zlib.gzipSync(Buffer.concat([...blocks, Buffer.alloc(1024)]), { level: 0 });
-  packed[9] = 255; // the byte that names the operating system
-  return packed;
-}
-
-/** One archive per skill, one for the collection, any `extra` files as they are, and a checksum list. Every skill folder carries the license. */
-export function archives(outputs: Map<string, string>, version: string, extra: ReadonlyMap<string, Buffer> = new Map()): Map<string, Buffer> {
+/** One archive per skill, one for the collection, and a checksum list. Every skill folder carries the license. */
+export function archives(outputs: Map<string, string>, version: string): Map<string, Buffer> {
   const out = new Map<string, Buffer>();
   const all = new Map<string, string>();
   const bySkill = new Map<string, Map<string, string>>();
@@ -114,7 +85,6 @@ export function archives(outputs: Map<string, string>, version: string, extra: R
     out.set(`${name}-${version}.zip`, zip(files));
   }
   out.set(`by-the-books-${version}.zip`, zip(all));
-  for (const [name, bytes] of extra) out.set(name, bytes);
   const sums = [...out].sort(([a], [b]) => (a < b ? -1 : 1)).map(([name, bytes]) => `${crypto.createHash('sha256').update(bytes).digest('hex')}  ${name}\n`);
   out.set('SHA256SUMS', Buffer.from(sums.join('')));
   return out;
