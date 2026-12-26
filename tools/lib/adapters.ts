@@ -4,7 +4,8 @@ import { tgz } from './zip.ts';
 
 export const MARKETPLACE = '.claude-plugin/marketplace.json';
 
-export type Plugin = { name: string; description: string; author: string };
+/** `repository` is what npm compares with the repository a package is published from. */
+export type Plugin = { name: string; description: string; author: string; repository?: object };
 type Meta = { plugin: Plugin; version: string; license: string | null };
 type Split = { name: string; description: string; skills: string[] };
 
@@ -66,7 +67,7 @@ export function openCodePackages(meta: Meta, outputs: ReadonlyMap<string, string
     stack,
   )) {
     const id = `opencode-${name}`;
-    const manifest = { name: id, version: meta.version, description, author: meta.plugin.author, ...(meta.license ? { license: meta.license } : {}), type: 'module', exports: { '.': './index.js' } };
+    const manifest = { name: id, version: meta.version, description, author: meta.plugin.author, ...(meta.license ? { license: meta.license } : {}), ...(meta.plugin.repository ? { repository: meta.plugin.repository } : {}), type: 'module', exports: { '.': './index.js' } };
     const listed = index.skills.filter((s) => skills.includes(s.name)).map((s) => ({ name: s.name, description: s.description }));
     const files = new Map([
       ['package/package.json', JSON.stringify(manifest, null, 2) + '\n'],

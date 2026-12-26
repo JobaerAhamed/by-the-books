@@ -1,8 +1,9 @@
 name: release
 
 # Publishes a release when a push to main changes the version in package.json
-# and CHANGELOG.md has a section for it. tools/release.ts decides. A manual run
-# rehearses unless dry_run is turned off.
+# and CHANGELOG.md has a section for it. tools/release.ts decides. The prepare
+# workflow makes that push after a merge that changes something for a user.
+# A manual run rehearses unless dry_run is turned off.
 on:
   push:
     branches: [main]
@@ -138,3 +139,24 @@ jobs:
           GH_REPO: ${{ github.repository }}
           VERSION: ${{ needs.gate.outputs.version }}
         run: gh release create "v$VERSION" --target "$GITHUB_SHA" --title "v$VERSION" --notes-file notes/notes.md dist/*
+
+  npm:
+    name: publish to npm
+    needs: release
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      id-token: write # npm trusts this workflow by its identity, so there is no token to keep
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist-ubuntu-latest
+          path: dist
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: lts/*
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+      - run: cd dist && sha256sum -c SHA256SUMS
+      - name: Publish the plugin packages
+        run: for package in dist/opencode-*.tgz; do npm publish "$package" --access public; done

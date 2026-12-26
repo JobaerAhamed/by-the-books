@@ -84,7 +84,10 @@ test('the release workflow publishes from one job, behind the gate and an enviro
     Object.entries(release.jobs)
       .filter(([, j]) => j.permissions)
       .map(([name, j]) => [name, j.permissions]),
-    [['release', { contents: 'write', 'id-token': 'write', attestations: 'write' }]],
+    [
+      ['release', { contents: 'write', 'id-token': 'write', attestations: 'write' }],
+      ['npm', { 'id-token': 'write' }],
+    ],
   );
   const job = release.jobs.release!;
   assert.equal(job.environment, 'release');
@@ -100,6 +103,20 @@ test('the release workflow publishes from one job, behind the gate and an enviro
     'the archives are checked before they are uploaded',
   );
   assert.doesNotMatch(commands, /\$\{\{/, 'values reach scripts through the environment');
+});
+
+test('a merge is prepared by a job that cannot write with its own token, and a release commit is left alone', () => {
+  const prepare = workflow('prepare.yml');
+  assert.deepEqual(prepare.on, { push: { branches: ['main'] } });
+  assert.deepEqual(prepare.permissions, { contents: 'read' });
+  const job = prepare.jobs.bump!;
+  assert.equal(job.permissions, undefined);
+  assert.equal(job.environment, 'prepare');
+  assert.equal(job.if, "${{ !startsWith(github.event.head_commit.message, 'chore(release):') }}");
+  const commands = job.steps.map((s) => s.run ?? '').join('\n');
+  assert.doesNotMatch(commands, /\$\{\{/, 'values reach scripts through the environment');
+  assert.ok(commands.indexOf('pnpm run verify') < commands.indexOf('git push'), 'the commit is verified before it is pushed');
+  assert.equal(workflow('release.yml').jobs.npm!.needs, 'release');
 });
 
 const due: Facts = { event: 'push', ref: 'refs/heads/main', publish: false, version: '0.2.0', before: '0.1.0', changelog: '## [Unreleased]\n\n## [0.2.0] - 2026-01-02\n\n- New.\n', tags: ['v0.1.0'] };
