@@ -26,7 +26,6 @@ const { loadProject } = await import('./lib/project.ts');
 const { sync } = await import('./lib/sync.ts');
 const { validatePackage } = await import('./lib/validate.ts');
 const { countTokens, TOKENIZER } = await import('./lib/text.ts');
-const { openCodePackages } = await import('./lib/adapters.ts');
 const { archives, replaceDir } = await import('./lib/zip.ts');
 const { quotes, syncPages } = await import('./lib/figures.ts');
 const { renderSite, site } = await import('./site.ts');
@@ -177,16 +176,10 @@ function budget(): number {
   return errors;
 }
 
-/** The plugin packages that go into dist/ beside the archives. */
-function packages(): Map<string, Buffer> {
-  const { project, compiled } = load();
-  return project.plugin ? openCodePackages({ ...project, plugin: project.plugin }, compiled.outputs, project.stack) : new Map();
-}
-
 function pack(): number {
   if (compileSkills(false)) return 1;
   const { project, compiled } = load();
-  const files = archives(compiled.outputs, project.version, packages());
+  const files = archives(compiled.outputs, project.version);
   replaceDir(path.join(root, 'dist'), files);
   for (const [name, bytes] of files) console.log(`dist/${name}  ${bytes.length} bytes`);
   return 0;
@@ -247,7 +240,7 @@ function verify(): number {
 
 function releaseCheck(): number {
   if (verify() || pack()) return 1;
-  const problems = checkArchives(root, packages());
+  const problems = checkArchives(root);
   for (const p of problems) console.error(`error  ${p}`);
   console.log(problems.length ? '\nRelease check FAILED' : '\nRelease check OK · archives match SHA256SUMS and every skill folder validates alone. Nothing was published.');
   return problems.length;

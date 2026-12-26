@@ -190,8 +190,8 @@ export function loadProject(root: string): Project {
       err('frontmatter', entryFile, (e as Error).message);
     }
   }
-  const { license: rawLicense, name, description, author, repository } = readObject(root, 'package.json');
-  const plugin = typeof name === 'string' && typeof description === 'string' && typeof author === 'string' ? { name, description, author, ...(repository && typeof repository === 'object' ? { repository } : {}) } : null;
+  const { license: rawLicense, name, description, author } = readObject(root, 'package.json');
+  const plugin = typeof name === 'string' && typeof description === 'string' && typeof author === 'string' ? { name, description, author } : null;
   const licenseText = fs.lstatSync(path.join(root, 'LICENSE'), { throwIfNoEntry: false })?.isFile() ? read(root, 'LICENSE') : null;
   const license = typeof rawLicense === 'string' && /^[A-Za-z0-9.+-]{1,40}$/.test(rawLicense) ? rawLicense : null;
   return { root, version, license, licenseText, plugin, stack, catalog, principles, skills, issues };

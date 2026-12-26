@@ -5,9 +5,8 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
-import { pathToFileURL } from 'node:url';
 import YAML from 'yaml';
-import { MARKETPLACE, openCodePackages } from '../tools/lib/adapters.ts';
+import { MARKETPLACE } from '../tools/lib/adapters.ts';
 import { AGENTS, CHECKED } from '../tools/lib/agents.ts';
 import { compile, VENDOR } from '../tools/lib/compile.ts';
 import { loadProject } from '../tools/lib/project.ts';
@@ -84,10 +83,7 @@ test('the release workflow publishes from one job, behind the gate and an enviro
     Object.entries(release.jobs)
       .filter(([, j]) => j.permissions)
       .map(([name, j]) => [name, j.permissions]),
-    [
-      ['release', { contents: 'write', 'id-token': 'write', attestations: 'write' }],
-      ['npm', { 'id-token': 'write' }],
-    ],
+    [['release', { contents: 'write', 'id-token': 'write', attestations: 'write' }]],
   );
   const job = release.jobs.release!;
   assert.equal(job.environment, 'release');
@@ -116,7 +112,6 @@ test('a merge is prepared by a job that cannot write with its own token, and a r
   const commands = job.steps.map((s) => s.run ?? '').join('\n');
   assert.doesNotMatch(commands, /\$\{\{/, 'values reach scripts through the environment');
   assert.ok(commands.indexOf('pnpm run verify') < commands.indexOf('git push'), 'the commit is verified before it is pushed');
-  assert.equal(workflow('release.yml').jobs.npm!.needs, 'release');
 });
 
 const due: Facts = { event: 'push', ref: 'refs/heads/main', publish: false, version: '0.2.0', before: '0.1.0', changelog: '## [Unreleased]\n\n## [0.2.0] - 2026-01-02\n\n- New.\n', tags: ['v0.1.0'] };
@@ -375,39 +370,6 @@ test('an adapter is never a skill: not packed, not copied and never a reason to 
   sync(root, compiled.outputs, true, compiled.adapters);
   assert.ok(fs.existsSync(path.join(root, '.claude-plugin/theirs.json')));
   assert.deepEqual([...archives(compiled.outputs, '1.2.3').keys()], ['alpha-1.2.3.zip', 'by-the-books-1.2.3.zip', 'SHA256SUMS']);
-});
-
-test('each plugin becomes one npm package that holds its own skills and a module that adds them', async () => {
-  const catalog = JSON.stringify({ alpha: { scope: 'a', boundary: 'b', stack: true }, beta: { scope: 'c', boundary: 'd' } });
-  const tree = { ...named(), 'shared/catalog.json': catalog };
-  const p = loadProject(project(tree));
-  const { outputs } = compile(p);
-  const build = () => openCodePackages({ ...p, plugin: p.plugin! }, outputs, p.stack);
-  const packages = build();
-  assert.deepEqual([...packages.keys()], ['opencode-n-stack-1.2.3.tgz'], 'a plugin without skills is left out');
-  assert.deepEqual([...packages.values()], [...build().values()]);
-
-  const dir = project({});
-  fs.writeFileSync(path.join(dir, 'p.tgz'), [...packages.values()][0]!);
-  assert.equal(spawnSync('tar', ['-xzf', 'p.tgz'], { cwd: dir }).status, 0);
-  assert.equal(fs.readFileSync(path.join(dir, 'package/skills/alpha/SKILL.md'), 'utf8'), outputs.get('skills/alpha/SKILL.md'));
-  assert.equal(fs.readFileSync(path.join(dir, 'package/LICENSE'), 'utf8'), fs.readFileSync(path.join(p.root, 'LICENSE'), 'utf8'));
-  const added: { id: string; description: string; path: string; content: string }[] = [];
-  const plugin = ((await import(pathToFileURL(path.join(dir, 'package/index.js')).href)) as { default: { id: string; setup: (ctx: unknown) => Promise<void> } }).default;
-  await plugin.setup({ skill: { transform: (change: (editor: unknown) => void) => Promise.resolve(change({ add: (s: (typeof added)[0]) => added.push(s) })) } });
-  assert.deepEqual([plugin.id, added.length, added[0]!.id], ['opencode-n-stack', 1, 'alpha']);
-  assert.ok(fs.existsSync(added[0]!.path) && added[0]!.description && !added[0]!.content.startsWith('---'));
-});
-
-test('dist/ must hold the plugin packages it is given, unchanged', () => {
-  const root = project(candidate());
-  const { outputs } = compile(loadProject(root));
-  const extra = new Map([['p-1.2.3.tgz', Buffer.from('one')]]);
-  sync(root, outputs, true);
-  replaceDir(path.join(root, 'dist'), archives(outputs, '1.2.3', extra));
-  assert.deepEqual(checkArchives(root, extra), []);
-  assert.match(checkArchives(root).join(), /does not hold exactly/);
-  assert.match(checkArchives(root, new Map([['p-1.2.3.tgz', Buffer.from('two')]])).join(), /differs from the built skills/);
 });
 
 test('a version bump changes the exact digest and leaves the content digest', () => {

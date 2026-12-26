@@ -5,10 +5,6 @@
   "description": "Portable engineering skills for coding agents, built from one source of truth.",
   "license": "MIT",
   "author": "Jobaer Ahamed",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/JobaerAhamed/by-the-books.git"
-  },
   "type": "module",
   "scripts": {
     "build": "node tools/btb.ts build",

@@ -7,10 +7,8 @@ import { spawn, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { MARKETPLACE, openCodePackages } from './lib/adapters.ts';
-import { compile } from './lib/compile.ts';
+import { MARKETPLACE } from './lib/adapters.ts';
 import { exportTracked } from './lib/export.ts';
-import { loadProject } from './lib/project.ts';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 /** Bytes one plugin may put on disk. A host copies the whole built folder for each, about 2 MB, so this leaves room to grow. */
@@ -187,34 +185,6 @@ const HOSTS: [string, () => string | Promise<string>][] = [
         (await listedByOpenCode(fs.realpathSync(project))).map((s) => s.name),
       );
       return 'installed by `btb install`, listed by the OpenCode server';
-    },
-  ],
-  [
-    'opencode',
-    async () => {
-      const project = path.join(work, 'opencode-plugins');
-      const config = path.join(env.XDG_CONFIG_HOME!, 'opencode/opencode.json');
-      fs.mkdirSync(project);
-      run('git', ['init', '-q'], project);
-      const source = loadProject(ROOT);
-      const packed = openCodePackages({ ...source, plugin: source.plugin! }, compile(source).outputs, source.stack);
-      for (const [file, bytes] of packed) {
-        const dir = path.join(work, 'packages', file);
-        fs.mkdirSync(dir, { recursive: true });
-        fs.writeFileSync(`${dir}.tgz`, bytes);
-        // npm reads the archive as it would when publishing it.
-        run('npm', ['publish', '--dry-run', '--offline', `${dir}.tgz`], project);
-        run('tar', ['-xzf', `${dir}.tgz`, '-C', dir]);
-        const { skills } = PLUGINS.find((p) => file === `opencode-${p.name}-${source.version}.tgz`)!;
-        fs.writeFileSync(config, JSON.stringify({ autoupdate: false, plugins: [path.join(dir, 'package')] }));
-        const under = fs.realpathSync(dir);
-        expect(
-          `opencode, ${file}`,
-          (await listedByOpenCode(fs.realpathSync(project), under, skills.length)).map((s) => s.name),
-          skills,
-        );
-      }
-      return `added by ${packed.size} packages built for npm, each on its own`;
     },
   ],
 ];

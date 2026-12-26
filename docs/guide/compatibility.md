@@ -1,6 +1,6 @@
 # Compatibility
 
-This page says where each agent is documented to read skills, and what this project has checked itself. `pnpm run test:install` tries six routes from a local copy into temporary folders, the plugin installs in Claude Code and Codex, `skills add`, `gh skill install`, and the repository installer and the two npm packages for OpenCode, and checks that every skill is loaded or listed. No model is asked to pick one, and nothing has been installed from the public repository.
+This page says where each agent is documented to read skills, and what this project has checked itself. `pnpm run test:install` tries five routes from a local copy into temporary folders, the plugin installs in Claude Code and Codex, `skills add`, `gh skill install` and the repository installer for OpenCode, and checks that every skill is loaded or listed. No model is asked to pick one, and nothing has been installed from the public repository.
 
 ## Skills directories
 
@@ -60,25 +60,6 @@ The format follows [create a marketplace](https://code.claude.com/docs/en/plugin
 ## OpenCode
 
 Skills copied by the repository installer were listed by an OpenCode 2.5.1 server.
-
-It also has plugins, which are npm packages. `pnpm run pack` builds the same two, `opencode-by-the-books` and `opencode-by-the-books-stack`, as `dist/*.tgz`. **They are not on npm yet.** Once they are:
-
-```sh
-opencode plugin add opencode-by-the-books
-opencode plugin add opencode-by-the-books-stack
-```
-
-Until then, unpack one and give its folder to `plugins` in `opencode.json`:
-
-```sh
-mkdir -p ~/opencode-stack && tar -xzf dist/opencode-by-the-books-stack-0.1.0.tgz -C ~/opencode-stack
-```
-
-```json
-{ "plugins": ["~/opencode-stack/package"] }
-```
-
-Each was loaded alone from an unpacked folder on the same server and listed exactly its own skills. The module in it only adds the skills and has no dependency. No model was asked to open one or to read its references.
 
 ## Codex and skill descriptions
 
