@@ -50,6 +50,10 @@ jobs:
     strategy:
       matrix:
         os: [ubuntu-latest, windows-latest]
+    # In PowerShell on Windows a pnpm command returns at once and runs nothing.
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
