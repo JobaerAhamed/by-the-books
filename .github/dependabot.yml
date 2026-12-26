@@ -1,0 +1,29 @@
+# Weekly updates, one pull request per ecosystem. The cooldown waits out releases
+# that are pulled or compromised in their first days. Security updates skip it.
+# Titles follow the commit rules in tools/commits.ts.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    commit-message:
+      prefix: build
+      include: scope
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      npm:
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: /
+    commit-message:
+      prefix: ci
+      include: scope
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]

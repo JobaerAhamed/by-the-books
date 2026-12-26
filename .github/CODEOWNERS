@@ -1,0 +1,26 @@
+# Who reviews what. The last matching line wins.
+# Do not require code owner review on main while there is one owner: nobody can approve their own pull request.
+
+* @JobaerAhamed
+
+# Guidance quality.
+/src/ @JobaerAhamed
+
+# Consistency across skills.
+/shared/principles/ @JobaerAhamed
+
+# Evaluation integrity.
+/evals/ @JobaerAhamed
+
+# Build and tooling.
+/tools/ @JobaerAhamed
+
+# The website. Listed after /tools/, so it wins.
+/tools/site/ @JobaerAhamed
+/shared/site/ @JobaerAhamed
+
+# CI and release.
+/.github/workflows/ @JobaerAhamed
+
+# Brand and visual identity.
+/docs/brand/ @JobaerAhamed

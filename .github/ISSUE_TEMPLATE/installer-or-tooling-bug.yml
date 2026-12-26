@@ -1,0 +1,35 @@
+name: Installer or tooling bug
+description: Installing, building or checking did not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        This issue is public. Before you post, remove customer and personal data, credentials and tokens,
+        private code, repository and host names and confidential decisions. A synthetic prompt that
+        reproduces the problem is best.
+  - type: textarea
+    attributes:
+      label: Command you ran
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened
+      description: Paste the output. Redact paths and names
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What you expected
+  - type: input
+    attributes:
+      label: Version, operating system and Node version
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Redaction
+      options:
+        - label: I redacted this report. It holds no credentials, personal or customer data, private code or confidential information.
+          required: true

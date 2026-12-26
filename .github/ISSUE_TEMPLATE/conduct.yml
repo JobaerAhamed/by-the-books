@@ -1,0 +1,32 @@
+name: Report a conduct concern
+description: Behaviour in this project that breaks the code of conduct
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        This issue is public. Say or link to what happened, and leave out
+        private details about anyone, yourself included. If you would rather not report in public, use
+        GitHub's own report controls on the comment or account.
+  - type: textarea
+    attributes:
+      label: What happened
+      description: Leave out names and private details
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Link to the comment, issue or pull request, if there is one
+  - type: textarea
+    attributes:
+      label: Which part of the code of conduct it breaks
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What would put it right
+  - type: checkboxes
+    attributes:
+      label: Redaction
+      options:
+        - label: I redacted this report. It holds no credentials, personal or customer data, private code or confidential information.
+          required: true

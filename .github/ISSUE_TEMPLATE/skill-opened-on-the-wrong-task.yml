@@ -1,0 +1,42 @@
+name: A skill opened on the wrong task
+description: Or stayed closed when it should have helped
+labels: [discovery]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        This issue is public. Before you post, remove customer and personal data, credentials and tokens,
+        private code, repository and host names and confidential decisions. A synthetic prompt that
+        reproduces the problem is best.
+  - type: input
+    attributes:
+      label: Skill and version
+      description: The version is `metadata.version` in its SKILL.md
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Prompt
+      description: Synthetic or redacted
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: What should have happened
+      options:
+        - It should have stayed closed
+        - It should have opened
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Other skills installed
+  - type: input
+    attributes:
+      label: Agent and model
+  - type: checkboxes
+    attributes:
+      label: Redaction
+      options:
+        - label: I redacted this report. It holds no credentials, personal or customer data, private code or confidential information.
+          required: true

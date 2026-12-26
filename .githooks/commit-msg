@@ -1,0 +1,3 @@
+#!/bin/sh
+# Refuses a message that breaks the commit rules. Turn on with `pnpm run hooks`.
+exec node tools/commits.ts "$1"

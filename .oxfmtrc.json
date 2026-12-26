@@ -1,0 +1,8 @@
+// Format for TypeScript, JavaScript and JSON.
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "singleQuote": true,
+  // In effect no limit: the tools are written one statement to a line, however long.
+  "printWidth": 320,
+  "ignorePatterns": ["skills", ".claude-plugin", "site", "dist", ".btb", ".claude/worktrees", "pnpm-lock.yaml", "shared", "evals", "tools/site", "*.md", "*.css", "*.html", "*.yml", "*.yaml", "*.toml"]
+}

@@ -1,0 +1,15 @@
+[
+  {"id": "start", "title": "Start", "for": "Install the skills and make sure your agent uses them.", "pages": [
+    {"to": "/docs/guide/install.md", "title": "Install", "for": "Install the skills with one command or another way, and later upgrade or remove them."},
+    {"to": "/docs/guide/how-skills-load.md", "title": "How skills load", "for": "See what your agent reads at each step and how many tokens that takes."},
+    {"to": "/docs/guide/how-skills-load.md#getting-skills-opened", "title": "Get skills opened", "for": "Add one line to your instructions so that your agent opens the skills."},
+    {"to": "/docs/guide/how-skills-load.md#choosing-skills", "title": "Choose between similar skills", "for": "Find out which skill to start with when two seem to fit."}
+  ]},
+  {"id": "help", "title": "Help", "for": "Look here when something does not work.", "pages": [
+    {"to": "/docs/guide/compatibility.md", "title": "Compatibility", "for": "Check where your agent reads skills and what has been tried with the real program."},
+    {"to": "/docs/guide/troubleshooting.md", "title": "Troubleshooting", "for": "Fix a skill that never opens or an installer that refuses, and read answers to short questions."}
+  ]},
+  {"id": "read", "title": "Read", "for": "Read the text of the skills.", "pages": [
+    {"to": "/skills/README.md", "title": "Skills", "for": "Browse every skill and the files in it."}
+  ]}
+]

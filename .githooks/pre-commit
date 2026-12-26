@@ -1,0 +1,14 @@
+#!/bin/sh
+# Looks for secrets in the staged files, then repairs their lint and format.
+# Turn on with `pnpm run hooks`. The secret scan needs gitleaks on the PATH. The
+# same scan runs on every pull request, so a clone without it can still commit.
+if command -v gitleaks >/dev/null 2>&1; then
+  gitleaks git --pre-commit --staged --redact --verbose --no-banner --log-level warn || {
+    echo "Commit refused: a staged file seems to hold a secret. Take it out, and replace the key if it was real." >&2
+    exit 1
+  }
+else
+  echo "gitleaks is not installed, so the staged files were not searched for secrets." >&2
+fi
+# Every worktree shares one git stash, so lint-staged is kept away from it.
+exec node node_modules/lint-staged/bin/lint-staged.js --no-stash --quiet

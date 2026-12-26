@@ -1,0 +1,45 @@
+name: A skill gave bad advice
+description: Wrong or irrelevant guidance from an installed skill
+labels: [skill-quality]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        **If the advice leads an agent toward an unsafe action, stop and report it privately, as the
+        [security policy](https://github.com/JobaerAhamed/by-the-books/security/policy) says. Do not post it here.**
+  - type: markdown
+    attributes:
+      value: >-
+        This issue is public. Before you post, remove customer and personal data, credentials and tokens,
+        private code, repository and host names and confidential decisions. A synthetic prompt that
+        reproduces the problem is best.
+  - type: input
+    attributes:
+      label: Skill and version
+      description: The version is `metadata.version` in its SKILL.md
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What you asked
+      description: Synthetic or redacted
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What the agent did because of the skill
+      description: Redact any output you paste
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What a good answer looks like
+  - type: input
+    attributes:
+      label: Agent and model
+  - type: checkboxes
+    attributes:
+      label: Redaction
+      options:
+        - label: I redacted this report. It holds no credentials, personal or customer data, private code or confidential information.
+          required: true

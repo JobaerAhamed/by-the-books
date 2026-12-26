@@ -1,0 +1,30 @@
+name: Suggest an improvement
+description: A sharper rule, a missing exception or example, or better tooling
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        This issue is public. Before you post, remove customer and personal data, credentials and tokens,
+        private code, repository and host names and confidential decisions. A synthetic prompt that
+        reproduces the problem is best.
+  - type: textarea
+    attributes:
+      label: What would you change
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: The situation where it would help
+      description: Synthetic or redacted
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Skill, if one
+  - type: checkboxes
+    attributes:
+      label: Redaction
+      options:
+        - label: I redacted this report. It holds no credentials, personal or customer data, private code or confidential information.
+          required: true

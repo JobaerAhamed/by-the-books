@@ -1,0 +1,40 @@
+name: Documentation or website problem
+description: A page, the README or the website is wrong, unclear or missing something
+labels: [documentation]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        This issue is public. Before you post, remove customer and personal data, credentials and tokens,
+        private code, repository and host names and confidential decisions. A synthetic prompt that
+        reproduces the problem is best.
+  - type: dropdown
+    attributes:
+      label: Where
+      options:
+        - Documentation page
+        - README
+        - Website
+        - Accessibility of the website
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Page or link
+      description: The path of the page, or the link to it
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What is wrong or missing
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What it should say
+  - type: checkboxes
+    attributes:
+      label: Redaction
+      options:
+        - label: I redacted this report. It holds no credentials, personal or customer data, private code or confidential information.
+          required: true

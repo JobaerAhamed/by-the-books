@@ -1,0 +1,9 @@
+[
+  {"id": "decide", "title": "Decide what to build", "for": "Start here with an idea or an unclear request."},
+  {"id": "design", "title": "Design the system", "for": "These help with choices that are hard to undo."},
+  {"id": "code", "title": "Write the code", "for": "These help while you write or change code."},
+  {"id": "ship", "title": "Ship it safely", "for": "Use these before a change reaches people."},
+  {"id": "lead", "title": "Plan and lead", "for": "These help you order work and support a team."},
+  {"id": "stack", "title": "Know your stack", "for": "Install only the ones for technologies you use."},
+  {"id": "more", "title": "More skills", "for": "These do not fit in the groups above."}
+]

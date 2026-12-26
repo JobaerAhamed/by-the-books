@@ -1,0 +1,5 @@
+#!/bin/sh
+# Runs every deterministic gate before a push. Turn on with `pnpm run hooks`.
+# git sets variables for hooks that would point the tests' own repositories here.
+unset $(git rev-parse --local-env-vars)
+exec pnpm run verify

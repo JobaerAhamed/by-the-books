@@ -1,0 +1,23 @@
+// Lint for TypeScript and JavaScript, with type-aware rules. Markdown belongs to rumdl, see .rumdl.toml.
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "import", "node", "promise"],
+  "categories": { "correctness": "error", "suspicious": "error" },
+  "options": { "typeAware": true, "denyWarnings": true, "reportUnusedDisableDirectives": "error" },
+  "env": { "node": true, "es2024": true },
+  "rules": {
+    // The test runner awaits its own `test()` calls.
+    "typescript/no-floating-promises": ["error", { "allowForKnownSafeCalls": [{ "from": "package", "package": "node:test", "name": "test" }] }],
+    // JSON and YAML are read into a stated shape, then validated.
+    "typescript/no-unsafe-type-assertion": "off",
+    // Sorting and reversing happen on arrays made on the same line.
+    "unicorn/no-array-sort": "off",
+    "unicorn/no-array-reverse": "off",
+    // A helper stays beside the one place that uses it.
+    "unicorn/consistent-function-scoping": "off",
+    "eslint/no-underscore-dangle": "off",
+    // Text checks look for control characters on purpose.
+    "eslint/no-control-regex": "off"
+  },
+  "ignorePatterns": ["skills", "site", "dist", ".btb", ".claude/worktrees", "tools/site"]
+}

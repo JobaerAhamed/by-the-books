@@ -1,0 +1,33 @@
+name: pull request title
+
+# The repository squash merges, so a pull request's title becomes the commit on
+# main and release:prepare reads it. tools/commits.ts holds the rules.
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: title-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  title:
+    name: conventional title
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: lts/*
+          package-manager-cache: false
+      - name: Check the title
+        # Anyone can write a title, so it reaches the script as data only.
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: node tools/commits.ts --title

@@ -1,0 +1,2553 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "tokenizer": "o200k_base via gpt-tokenizer (estimate, not host usage)",
+  "skills": [
+    {
+      "name": "ai-engineering",
+      "description": "Use this skill when a product feature built on a language model makes things up, misses facts in your documents, forgets earlier messages, calls the wrong tool, costs too much or got worse with no deploy. Also for judging prompt or model changes, LLM judges, retrieval (RAG), fine-tuning, agents and answer caching. Not for configuring a coding assistant.",
+      "status": "candidate",
+      "digest": "ba40448f845508b0060be62fd351ba00914e2178b3693157717ad22c22102aa5",
+      "contentDigest": "0bf4c7da525f45226a2ac3be16d7ae7f9da6e67983fa5eee522dba5bd9a55552",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 2094,
+          "sha256": "a7fdbb2515063f2da89d1e621ff71da0798a2f335adaf93354e17652021131b1"
+        },
+        {
+          "path": "references/added-machinery.md",
+          "tokens": 779,
+          "sha256": "19afe1fe07f53759af81a67d98d762c537a124faa15b663a89677963193aa602"
+        },
+        {
+          "path": "references/cached-answers.md",
+          "tokens": 811,
+          "sha256": "ac17cc0655a3850eafa55083c8ef403a4bd0cd2f44b6ff84cbee04101df8b22d"
+        },
+        {
+          "path": "references/call-records.md",
+          "tokens": 759,
+          "sha256": "adcc8e8287375723e825a6db385cd51835939726900a8232701e096232d3271f"
+        },
+        {
+          "path": "references/confident-errors.md",
+          "tokens": 817,
+          "sha256": "58d6c8d875d813410dec96a5bb1bb3e50c9ff44147c5d9e0c5358a535d55723c"
+        },
+        {
+          "path": "references/cost-and-latency.md",
+          "tokens": 1087,
+          "sha256": "4d5551478c6777480df1b7ff00a79850e54d40b547758d88e028f886f7b97f06"
+        },
+        {
+          "path": "references/document-preparation.md",
+          "tokens": 863,
+          "sha256": "1204160372a5eb057e32e00fa12a277d7eea777de52de002c7ed594ce4fc36ad"
+        },
+        {
+          "path": "references/failure-diagnosis.md",
+          "tokens": 786,
+          "sha256": "dcfed08e09af64c053747d9e6e60fe5d5a305fc912dc2c3e2fbd3369127913f7"
+        },
+        {
+          "path": "references/long-conversations.md",
+          "tokens": 727,
+          "sha256": "948fd7536267ee5099a4034054c9f62418fea171d76bef1be82455434658391a"
+        },
+        {
+          "path": "references/model-choice.md",
+          "tokens": 832,
+          "sha256": "d7b90c6613d0640d4819d802846923bdca15bf21f1e7130439d108e4e9bafee1"
+        },
+        {
+          "path": "references/model-grader.md",
+          "tokens": 788,
+          "sha256": "0e14f1a92ffb7aa5c4632da0beb2b4a1f858798bd1dbd0fa2fd4cb1e16a7e542"
+        },
+        {
+          "path": "references/multi-step-runs.md",
+          "tokens": 921,
+          "sha256": "fe9d83f2c222cbf9ec69c38e18529fd3b8dcc08ebe504067650e2c6837598ae9"
+        },
+        {
+          "path": "references/output-scoring.md",
+          "tokens": 779,
+          "sha256": "c0551cfe13454a2311c543a8bc2729efa3cb4b38fb6bbab56f423b4cc7ef1d11"
+        },
+        {
+          "path": "references/prompt-edits.md",
+          "tokens": 774,
+          "sha256": "874ea494ba174556f4a79fb5470f8bfdee90e4e37689251816ff2f4af1bd9cb8"
+        },
+        {
+          "path": "references/retrieval-misses.md",
+          "tokens": 804,
+          "sha256": "d832072626849da2c7850db4a494da551379432e5443b2efe6e0d780730b5b6d"
+        },
+        {
+          "path": "references/retrieval-need.md",
+          "tokens": 898,
+          "sha256": "413ffce9801221606892712e0a50954216d57680d480bd257146b997965acdd3"
+        },
+        {
+          "path": "references/silent-drift.md",
+          "tokens": 772,
+          "sha256": "b6e2b7eeda172f008631097ba41642bfcdd8d5a8c6f90ea209019c674bc86aaf"
+        },
+        {
+          "path": "references/structured-output.md",
+          "tokens": 840,
+          "sha256": "fdd840ca89206b96fabfb78ce6715dbaa03eee078587d0d8b23f5d720d2e9f00"
+        },
+        {
+          "path": "references/success-bar.md",
+          "tokens": 938,
+          "sha256": "824ff819ffc0b2904e1b2339173665f8e83b43b1594ba8f2c7a5a90a0dcb0240"
+        },
+        {
+          "path": "references/tool-calls.md",
+          "tokens": 855,
+          "sha256": "24dd8cf1c4851d9369c3c868de21daead6fe3bc3c74dacedaa48630ed6b42eb5"
+        },
+        {
+          "path": "references/training-data.md",
+          "tokens": 765,
+          "sha256": "eef3199c92d0f7f5bc65eafedb6d020f8bc070f55d23e1c68b4b71672c3927cc"
+        },
+        {
+          "path": "references/tuning-decision.md",
+          "tokens": 801,
+          "sha256": "4b9758380b9d7cd1ebf489d74b187648ec00b7789a3ae25d707408f3a730a29b"
+        },
+        {
+          "path": "references/untrusted-content.md",
+          "tokens": 897,
+          "sha256": "a19356744df70d3ff66d378555dab5d4284183ad3b0771539fdd5ac072b553d8"
+        },
+        {
+          "path": "references/user-feedback.md",
+          "tokens": 779,
+          "sha256": "eaa8b7d01f8e0b0e78fc17cd672a41f943ff7740354fbeb8314908a4d3fd4ec2"
+        },
+        {
+          "path": "references/version-comparison.md",
+          "tokens": 732,
+          "sha256": "b267d88920809f69fc2ddac77eab95467ae806827167dcd7976850bd13ec5bc7"
+        }
+      ]
+    },
+    {
+      "name": "api-engineering",
+      "description": "Use this skill when callers of an API get duplicate orders or charges, lose replies, miss records after paging, break after a response change, or receive webhooks twice. Use it to design or review endpoints, schemas, errors, rate limits, retries, async jobs, versioning and deprecation as callers see them. Not for tuning a query or a deployment behind an unchanged contract.",
+      "status": "candidate",
+      "digest": "83ed31736a2a3a76bb1251b4877a6bd184df35a3fb46617b8906d4e18df2c527",
+      "contentDigest": "50ac42a164178fc214ec4e36471a00a83c79524455ece9726c4a875d076dcd23",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 1997,
+          "sha256": "d932177c5ae32083ea441ce082b2c37cce875dc5fbfefbe960d774401113266f"
+        },
+        {
+          "path": "references/actions.md",
+          "tokens": 790,
+          "sha256": "580c24748c3e9c54d126943c4275dcbc5cdf801376e2fb84797facc541dd47c7"
+        },
+        {
+          "path": "references/batch.md",
+          "tokens": 716,
+          "sha256": "b7eb8b687d204a45c4bc392491e7bbf4c529a1934b1a59beb423b696cbb46d01"
+        },
+        {
+          "path": "references/binary-schemas.md",
+          "tokens": 1022,
+          "sha256": "4a8192c7492b52d3fc93cf217a3bedd3db1d59c69dcf1e4d6232c295af0ffcb3"
+        },
+        {
+          "path": "references/changed-response.md",
+          "tokens": 1015,
+          "sha256": "a2d70ee0f31d13e1ec9ea7560cb8be653044dcba7a2762a7e7e5b2e4cc2169ef"
+        },
+        {
+          "path": "references/client-retries.md",
+          "tokens": 890,
+          "sha256": "0e1d97247dfa2974029d22f389cb8a67889afe0aa9b005e59b9099692f78840f"
+        },
+        {
+          "path": "references/contract-checks.md",
+          "tokens": 728,
+          "sha256": "65d1bcf59fd4c0b535cf7a036ddb0aef51af822a284ee93104bbbed1d75fc3de"
+        },
+        {
+          "path": "references/developer-debugging.md",
+          "tokens": 359,
+          "sha256": "6151c95c1c05388c8241330bc3b0f9bbbfe751ffe42889c2ba94caf7e061d60c"
+        },
+        {
+          "path": "references/developer-docs.md",
+          "tokens": 479,
+          "sha256": "1872c1de677e0c9f8038e6331bcce7025cb4ab81b3c886a0b242501c32761e42"
+        },
+        {
+          "path": "references/errors.md",
+          "tokens": 730,
+          "sha256": "6c7e38a377d8c97c337553546ffa506abff6930210d7a5b074659518d23c1e09"
+        },
+        {
+          "path": "references/event-authenticity.md",
+          "tokens": 778,
+          "sha256": "362d7c00efff1413e979bc36b97d78bda4d92fc099785247acd139d3ee5f7fb1"
+        },
+        {
+          "path": "references/external-effect.md",
+          "tokens": 841,
+          "sha256": "56d5c761a762e5f4fa233500c84ad26700d915bb21cb1fc76ffabbcc11397993"
+        },
+        {
+          "path": "references/field-types.md",
+          "tokens": 880,
+          "sha256": "4608fb727f63d6e9a1b651274874f93a7f5fb6bacba0dc3a1d1b2eaae8126b29"
+        },
+        {
+          "path": "references/http-details.md",
+          "tokens": 1135,
+          "sha256": "b88860ce682566b6c865deba880b1c636a190c846be8642b45a183a636c9e6c8"
+        },
+        {
+          "path": "references/interaction-style.md",
+          "tokens": 664,
+          "sha256": "37259902bf2ddcc85703045496d48ca1812ff3b46e1ccb3414b878fa186ace99"
+        },
+        {
+          "path": "references/lists.md",
+          "tokens": 946,
+          "sha256": "cc5c6f3c1f7fe89aa1665d3302da5e32ade989ad3615c84666b975be6971a7ef"
+        },
+        {
+          "path": "references/lost-reply.md",
+          "tokens": 1110,
+          "sha256": "925b3c68aa1d40d0a3fa47b512eb79cd752632a614b2a57f7f8458aa07d5c1a4"
+        },
+        {
+          "path": "references/new-surface.md",
+          "tokens": 965,
+          "sha256": "37bc1926e9f50ad5b6a3a7345f04d0f9da2af80cac8636a1921a40d0f422cee5"
+        },
+        {
+          "path": "references/rate-limits.md",
+          "tokens": 905,
+          "sha256": "83429d846c9fc5293f0ad9b6fcf37b058a581609463c888446d1551c3aa0758f"
+        },
+        {
+          "path": "references/read-after-write.md",
+          "tokens": 721,
+          "sha256": "01f459afb9ca072acbdb0b8106eef4b69dc3ee89b38722a1546ff5bdcd05b7e3"
+        },
+        {
+          "path": "references/receiving-events.md",
+          "tokens": 908,
+          "sha256": "c4aa39131baa5509e29d884688d422070d6523affb75af6861b56ed0fdf9aa9f"
+        },
+        {
+          "path": "references/retirement.md",
+          "tokens": 859,
+          "sha256": "ad6844c0190907931e632109771daf90f31fcc40bbb0deaed9485a226c0989bc"
+        },
+        {
+          "path": "references/revisions.md",
+          "tokens": 507,
+          "sha256": "d6288c13728ef24a6cd5ccb57f784865e16c04079bb585e35be5d22bd7e484a0"
+        },
+        {
+          "path": "references/sending-events.md",
+          "tokens": 865,
+          "sha256": "2cbe98cfa6751f87c066910794d1bc554b3ab0d264189be569199c1acbb8536d"
+        },
+        {
+          "path": "references/slow-work.md",
+          "tokens": 905,
+          "sha256": "c64841371ee3948bc9b62ea21deff4a3c79b16c526603f9fb2044f176359cf03"
+        },
+        {
+          "path": "references/updates.md",
+          "tokens": 906,
+          "sha256": "e02c272e15c112dde54ad4de821103c81f77010193c103c26598192327a110b9"
+        },
+        {
+          "path": "references/version-scheme.md",
+          "tokens": 904,
+          "sha256": "4cc6b27a2d6e4dc66ab986142495ac58576cbc9e11c9a7831726091460172e7b"
+        }
+      ]
+    },
+    {
+      "name": "data-engineering",
+      "description": "Use this skill when stored data is wrong, slow or at risk: double bookings, oversold stock, lost edits, a message applied twice, stale reads after a save, a cache or search index out of sync, slow queries, too many connections. Also for schema migrations, backfills, choosing a database or store, table design, bulk deletes, sharding, backups and restores. Not for warehouse pipelines.",
+      "status": "candidate",
+      "digest": "035c0710441ae140b67970baf217c778381bee7b9c2b012ec32c13c423c46393",
+      "contentDigest": "d0596e2c40110b8713bddf698941ab2b53a4bcb9ec636bd51d20f136f171e4a1",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 2105,
+          "sha256": "55c8c959288f9ab5f60b6aca411b48c006aabd1c773eab946b4d3fe06f7f4a49"
+        },
+        {
+          "path": "references/backfill.md",
+          "tokens": 836,
+          "sha256": "01141a0a2dfda5d2220dd3cd93c862c21da1877092b562309b4a6742b6d5d131"
+        },
+        {
+          "path": "references/bulk-delete.md",
+          "tokens": 1196,
+          "sha256": "eecaaef19157cc2e73a38c31db5b8ae159338f542f59a0888391dec1ddd6000a"
+        },
+        {
+          "path": "references/cache-capacity.md",
+          "tokens": 570,
+          "sha256": "9a45c103e624a8bc5d3f8d7872abdc892ffdc1484763fe3c14bb2d505724c449"
+        },
+        {
+          "path": "references/cache.md",
+          "tokens": 1074,
+          "sha256": "925e91245a458f0aa50e9bce28f4b8b97a60903f5cc71c63378ddeb1df3c714a"
+        },
+        {
+          "path": "references/connections.md",
+          "tokens": 976,
+          "sha256": "97ccca463d2de2862c6dffd7a6804da878d027938036eb03e9689c716fc301e0"
+        },
+        {
+          "path": "references/constraints-and-types.md",
+          "tokens": 995,
+          "sha256": "5010b77ef5f22b71a14abe0aeef61565fbc711b79ac7d23312a3e11275e60e54"
+        },
+        {
+          "path": "references/data-repair.md",
+          "tokens": 1038,
+          "sha256": "72a9feac4950241dc04fad25d672e6a39ee8282c69571a2bb3ec5f761f96b90f"
+        },
+        {
+          "path": "references/database-errors.md",
+          "tokens": 693,
+          "sha256": "d3ce655b5d4783fcbb9a42c3170708d51c9374ccbc3f251b06fd8e24289d9c62"
+        },
+        {
+          "path": "references/database-tests.md",
+          "tokens": 485,
+          "sha256": "dac2086ea0e54b080f945c2bf78b29ba3b42f6fbd14e0e27644de4b313a6a73b"
+        },
+        {
+          "path": "references/event-time-buckets.md",
+          "tokens": 486,
+          "sha256": "f824c13d87266756d91f14d5fa49cbfb4897a5f1ad80e01a44b764f71e59e2f0"
+        },
+        {
+          "path": "references/group-winner.md",
+          "tokens": 471,
+          "sha256": "3521b9f461391e07e1b7c7549a033294d3aee0231fad10100cc785706dae3f8a"
+        },
+        {
+          "path": "references/large-read.md",
+          "tokens": 896,
+          "sha256": "0a0849b3c75aa17a8844bbe921bc5cd71c08198eb24468968dfa8b705dd1cda9"
+        },
+        {
+          "path": "references/lost-update.md",
+          "tokens": 865,
+          "sha256": "f605e024732ae054ec958109c29e9a3ce52c2c404a98e8e889d5e74f04aa64f3"
+        },
+        {
+          "path": "references/migration-locks.md",
+          "tokens": 890,
+          "sha256": "831cb18e3c3e6b855eadc16def5a1a4dff8e0619644df9ea5ebf986e5d68bb09"
+        },
+        {
+          "path": "references/precomputed-read.md",
+          "tokens": 890,
+          "sha256": "85130faba4ce6277309a96b85525bc987dec97a5908e3eb9156fbceb947c6f9e"
+        },
+        {
+          "path": "references/propagate-change.md",
+          "tokens": 1005,
+          "sha256": "7aa96b538fa6c5e11dab8beb94c3160657b9ae2e4066818b55acddb187aa1c67"
+        },
+        {
+          "path": "references/repeated-write.md",
+          "tokens": 954,
+          "sha256": "8d01af7f8024c2727e787103e05e46c6720e3f434258765c29378409ec3a4d3f"
+        },
+        {
+          "path": "references/restore-readiness.md",
+          "tokens": 938,
+          "sha256": "b05b6be875b61c1c15c6fefb1ef986114284dfcf66dcefd66422a46fa394f73c"
+        },
+        {
+          "path": "references/schema-rollout.md",
+          "tokens": 1114,
+          "sha256": "b40425c470e260207abe4822ecbb9ddce3a0b92e69a23531b1866cc3a2632e81"
+        },
+        {
+          "path": "references/set-rule-race.md",
+          "tokens": 1186,
+          "sha256": "55f5130c8e102c1229ce4f16b5ed486ed4fcaf81858989cb43bf74aa6e3e5990"
+        },
+        {
+          "path": "references/sharding.md",
+          "tokens": 868,
+          "sha256": "4fcbef84b77721ea2a7c565168e7e9f60dd701345f2632c10e85ed4e926fcb08"
+        },
+        {
+          "path": "references/slow-query.md",
+          "tokens": 959,
+          "sha256": "57173bbe24f995916e1ffb37d16ec5f597a15798a5aef85fc8080b1f69a3744d"
+        },
+        {
+          "path": "references/soft-delete.md",
+          "tokens": 892,
+          "sha256": "550e25fe7b984a64836ef472a158ccbd7f9a3bc0f28f729a2b97b6a709711f0f"
+        },
+        {
+          "path": "references/split-database.md",
+          "tokens": 1070,
+          "sha256": "44e290c181cccc42d3ede3476fcf9da792632e83aa1d4d34ca10dae1672d2600"
+        },
+        {
+          "path": "references/stale-read.md",
+          "tokens": 940,
+          "sha256": "3b3b8df4638f2ab0b20862655c6120280f10cdb884cb7356d2a1e44ba5c11a7d"
+        },
+        {
+          "path": "references/store-choice.md",
+          "tokens": 965,
+          "sha256": "5ab5269bd7209eb299bbaeb2a2bfa5898fc4b1a3575c45a5107e818862c833de"
+        },
+        {
+          "path": "references/stored-documents.md",
+          "tokens": 449,
+          "sha256": "87cf3aebfa27665161139d608d01fbd6f6c79b39f6b7aaa674eeafdf7a0014f0"
+        },
+        {
+          "path": "references/table-queue.md",
+          "tokens": 486,
+          "sha256": "b99a496ad4d5ea372d1d192b98657b8c08f4522cc0fa0123dd8cca4a1f1f91a4"
+        },
+        {
+          "path": "references/table-shape.md",
+          "tokens": 1006,
+          "sha256": "51850304e8b9848597d4f404bd89b27a497abce6f0cfee77e157b7351b3daf67"
+        }
+      ]
+    },
+    {
+      "name": "delivery-planning",
+      "description": "Use this skill when someone asks what order to do the work in, how to break up a big change, how long it will take or how to hit a date it will not fit. Also for a stalled migration, a cloud move, an upgrade several versions behind, rewrite versus patch, splitting a feature between developers, or a plan to check before starting. Not for rolling out a finished build or writing a test plan.",
+      "status": "candidate",
+      "digest": "d3ca970e12f3fe8b06dc056cf5c89d09f5432de27e142d0a997a129e055e6ada",
+      "contentDigest": "1b1b2354795831285c72f2b07890e7683d652fbf406287d5e0f2b57a26f07907",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 1933,
+          "sha256": "8b3e38183280078e588a2e3b7da19c9f629914e9e66cba88a2de228e6e6c2ebd"
+        },
+        {
+          "path": "references/almost-done.md",
+          "tokens": 865,
+          "sha256": "bd40acdebcb91d318378cbcd9e2c3dd72aabffab87b8875d8504100ead5781f0"
+        },
+        {
+          "path": "references/automate-a-process.md",
+          "tokens": 566,
+          "sha256": "a9e43af349e3390992f9c01cfc9f8d8df2aff3e3de207a991141ed11187ac7a9"
+        },
+        {
+          "path": "references/change-reach.md",
+          "tokens": 838,
+          "sha256": "c009db02b4567936aded7ae626aa4ba6f96ac8e276ab2748c74c8d720844af6b"
+        },
+        {
+          "path": "references/cloud-move.md",
+          "tokens": 736,
+          "sha256": "0eaee09d674d8e6017519f28392d2a64b9cd7e810aea4e05eb85e3d7bc721809"
+        },
+        {
+          "path": "references/estimates.md",
+          "tokens": 783,
+          "sha256": "0c89d9dd7a34001c78dff7e58f8ef6b79bf7bea4fcccae74281abda21255ae9d"
+        },
+        {
+          "path": "references/first-step.md",
+          "tokens": 818,
+          "sha256": "c4e1b802710ef4f1bf0da50e932667e418a7544b852386c410a3b299ab5f99f8"
+        },
+        {
+          "path": "references/irreversible-steps.md",
+          "tokens": 1195,
+          "sha256": "d5c39268dee4fdc4162539e4fb14c2f2b23f26028b1a29f0a81ff48614c854bb"
+        },
+        {
+          "path": "references/long-wait.md",
+          "tokens": 706,
+          "sha256": "9c3abc490db83a6d9428d93382c5190782a7fdb7ee9fe0490432014d766753cd"
+        },
+        {
+          "path": "references/parallel-streams.md",
+          "tokens": 790,
+          "sha256": "abcb0f9ab8d8654c2e8aba5863c106e27289d622d169f7311f1c031cfb1b3700"
+        },
+        {
+          "path": "references/planning-depth.md",
+          "tokens": 1197,
+          "sha256": "e5a115d27a19194271975219b55353eddb0eeee6ad7362e1a72367213ccdc4fa"
+        },
+        {
+          "path": "references/replacement-size.md",
+          "tokens": 1013,
+          "sha256": "81e8ea2cf4693875d6a016ec07cd900694fefbd62527221ea83c9ccd9657c9fb"
+        },
+        {
+          "path": "references/slipping-plan.md",
+          "tokens": 853,
+          "sha256": "004d78a4d4495dd895853511dac2bb883559848abcfb73cbc5405cbaf00d405a"
+        },
+        {
+          "path": "references/spike-or-slice.md",
+          "tokens": 835,
+          "sha256": "cfbdcdb563a5f92e5705be90d0bb59addbd2cefbe8dafafffa86006d71410e88"
+        },
+        {
+          "path": "references/staged-migration.md",
+          "tokens": 1251,
+          "sha256": "436d3dbe41a0028df361e5fa2b175cfddbd9cd9ea79dcc059f91e1711549073a"
+        },
+        {
+          "path": "references/step-checks.md",
+          "tokens": 731,
+          "sha256": "e9234fe7d23bf00721bcde0e73c3449930ae881216bee08eb9dba5423a60d646"
+        },
+        {
+          "path": "references/step-size.md",
+          "tokens": 950,
+          "sha256": "b27a454d08244774bebc56b8f73af8e03c61128c8a64015fc94c77a9650fefe9"
+        },
+        {
+          "path": "references/stuck-migration.md",
+          "tokens": 880,
+          "sha256": "36736547c967aca0efb8e1c1e183a5b503640573afd6daff430ff974ebd5d673"
+        },
+        {
+          "path": "references/version-upgrade.md",
+          "tokens": 1139,
+          "sha256": "5c31c4947066d98428f8432db5f2006f6d4cbb5a6e44a698ebcd2d2d9bee10cb"
+        },
+        {
+          "path": "references/weak-tests.md",
+          "tokens": 921,
+          "sha256": "68602c0415f7d55d2e1d3e9136fad9e5901facc66057320b89c073209156516a"
+        },
+        {
+          "path": "references/wont-fit.md",
+          "tokens": 890,
+          "sha256": "f2557d48f9571c38a296d9e3275f48a812add8fee650da002219bfaa9867aea5"
+        }
+      ]
+    },
+    {
+      "name": "domain-engineering",
+      "description": "Use this skill when deciding what enforces a business rule or how to model a business area: a status set from many places, impossible combinations, double bookings, fields that disagree, old invoices changing after a price change, totals off by a cent, piled-up flags, one word with two meanings, an order stuck half done. Skip questions only about indexes, lock syntax or status codes.",
+      "status": "candidate",
+      "digest": "8d774ecf0d12839c3635be19bac1093875faeaf44fcc805706d38e636d89993a",
+      "contentDigest": "fd8b6e6aad974068db99105c327c64c92560e6f151d4bcc276eeadf4b7d6be98",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 2077,
+          "sha256": "c29ccf4f4901e4c3f83e4d1a438835e3a42485c890ec9003a6258153a1e3c87f"
+        },
+        {
+          "path": "references/business-vocabulary.md",
+          "tokens": 849,
+          "sha256": "9d0dde98778df09e621e489e22913da30ec17eef3c53ccd1d9be12a41510722b"
+        },
+        {
+          "path": "references/changing-policy.md",
+          "tokens": 754,
+          "sha256": "07b52eb5fde09d1d8828204a93f070dce90adf746851ccccd0813ead9b80a2e6"
+        },
+        {
+          "path": "references/derived-status.md",
+          "tokens": 932,
+          "sha256": "d2eb1b661e42f64a41110b574cb3be4965f24dc29ccac8cc22253635a8974905"
+        },
+        {
+          "path": "references/domain-event.md",
+          "tokens": 993,
+          "sha256": "117428e7db398ed276c3a85e8fc7677b3a056db1c7fe2f33c101af199637e108"
+        },
+        {
+          "path": "references/fact-ownership.md",
+          "tokens": 949,
+          "sha256": "c851562a51b6c869f36345bb9888ea6e35df6cd75ba3d45f570c988ff6e1de2e"
+        },
+        {
+          "path": "references/frozen-values.md",
+          "tokens": 720,
+          "sha256": "ab56ac7206e1feb1a25bb357c03b9e93cbc2ec46840bb93132851b6e6d1e781a"
+        },
+        {
+          "path": "references/identity.md",
+          "tokens": 953,
+          "sha256": "e6dffabde5e5969e12a1e3099a9ad4505bcef1903fd73d378bd8c4b66c09bc2e"
+        },
+        {
+          "path": "references/lifecycle.md",
+          "tokens": 759,
+          "sha256": "ac910ff1118099ee39303fee61527b8efbb464621a46b254e037f6c923e2f4a9"
+        },
+        {
+          "path": "references/missing-concept.md",
+          "tokens": 828,
+          "sha256": "a5141b26d11c5abf86fd9e047916168f9db20ebdb456ba098634ad4d709da51d"
+        },
+        {
+          "path": "references/model-code-drift.md",
+          "tokens": 405,
+          "sha256": "1f7e574e8352546de8448a62df50337b93ff62c47315f12c9ca8818d3eb85332"
+        },
+        {
+          "path": "references/model-depth.md",
+          "tokens": 824,
+          "sha256": "982632162db573ee16cce7062b568bba22223d45b94a1655c7b243d2091d81a3"
+        },
+        {
+          "path": "references/model-scenarios.md",
+          "tokens": 852,
+          "sha256": "06b974b8723cedb8bed063fa0c77d81c7f04d8bf675a32349ce91283c1a02604"
+        },
+        {
+          "path": "references/multi-owner-process.md",
+          "tokens": 1263,
+          "sha256": "e82e313d16211148ffde61ac6fdd364c69d501699b6f6f0a026db0b946c484b3"
+        },
+        {
+          "path": "references/outside-model.md",
+          "tokens": 956,
+          "sha256": "71cffdce73c1ef7b56413dcf064e6e0063d1baf5d12e60948aa813d153abe739"
+        },
+        {
+          "path": "references/overloaded-term.md",
+          "tokens": 813,
+          "sha256": "a909129a267a76ad502d4447d3c64af8de339d0bb219a838bd591a1b735c677d"
+        },
+        {
+          "path": "references/relational-mapping.md",
+          "tokens": 612,
+          "sha256": "a304eb31873cf2f282f129b58538da7c526122973be75634ea00089032c459c7"
+        },
+        {
+          "path": "references/rule-home.md",
+          "tokens": 924,
+          "sha256": "a8dcdaacbe699774e75d3d2a8a0cecd5522988a95607642d969e2bd5b5110b18"
+        },
+        {
+          "path": "references/rule-strength.md",
+          "tokens": 789,
+          "sha256": "2bdc64402dad2964d3cac401eebdbf5221b84131a9113a866cacbd226b63d776"
+        },
+        {
+          "path": "references/set-rule.md",
+          "tokens": 885,
+          "sha256": "ef6f3f5c5984705a654c133e0f0879b0688101f1e292263f334777ccc608fc77"
+        },
+        {
+          "path": "references/state-shapes.md",
+          "tokens": 800,
+          "sha256": "eb84a2ba5bf04504990ebcde38cfbf3ea8af9168dcc64f1a6e736c548abd1714"
+        },
+        {
+          "path": "references/undo-and-correction.md",
+          "tokens": 861,
+          "sha256": "06ec1188155e7002462e970a1e31613626e75f32c014c45609b4e42b32b84b7d"
+        },
+        {
+          "path": "references/unit-of-change.md",
+          "tokens": 903,
+          "sha256": "e1522485dd7150dda796e966ea96a2b88b64b26374fb2409a966225c03120320"
+        },
+        {
+          "path": "references/value-types.md",
+          "tokens": 959,
+          "sha256": "ed01caa73a8e3b9475ab03defc6dea6de9572b38b296fbc5e4dd9160cd59fd44"
+        }
+      ]
+    },
+    {
+      "name": "engineering-leadership",
+      "description": "Use this skill when handing work to a person or coding agent, checking it, or telling someone it falls short. Also for circular arguments, reopened decisions, harsh or slow code review, executive briefs, team metrics, teams that will not migrate, single-expert systems, hiring, team structure, low motivation, interruptions and adopting coding assistants. Not for task order or estimates.",
+      "status": "candidate",
+      "digest": "5ad1971e2efe9b66c1124202410017a33e73092bd0567c295821b8598d4f838b",
+      "contentDigest": "d5288176843cca67c65ce1ab373d98bfb1036d39c288bca946d8d812d9420995",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 2241,
+          "sha256": "38645e589f73d9e7ac552befd57751334afce8e7e0616e32ff8e9025da701ac2"
+        },
+        {
+          "path": "references/assistant-adoption.md",
+          "tokens": 749,
+          "sha256": "69403574295c75f494ad60c4bb3841386245330f5a91ded80097a946e4e1f193"
+        },
+        {
+          "path": "references/assistant-roles.md",
+          "tokens": 420,
+          "sha256": "c8daaaa8df8d1e628a80e0c5b83d4c14924ce23ea0e04f97fe3aa67544e17ed6"
+        },
+        {
+          "path": "references/brief.md",
+          "tokens": 928,
+          "sha256": "7d81327b7c5db830290056037b84ff75e7632c5be1e5646ccc5d82c8b3dbd5c2"
+        },
+        {
+          "path": "references/briefing.md",
+          "tokens": 683,
+          "sha256": "bdd91bf730be735a33c4b026d26fdaff9fe184f235951744f897586a06087889"
+        },
+        {
+          "path": "references/compare-options.md",
+          "tokens": 727,
+          "sha256": "59cb9d5df17840b952d1b95f17c8261911d2e1073d201201ce76552570f1e319"
+        },
+        {
+          "path": "references/decision-record.md",
+          "tokens": 742,
+          "sha256": "a22922d8d26fba43f4ec9a0051057e855f089f865fe8747369e271911bf6a15a"
+        },
+        {
+          "path": "references/decision-setup.md",
+          "tokens": 1081,
+          "sha256": "685250f6d5b90e3db802bfe534bf4a3bb053f4b95a5a6d8ded4add080e3765f1"
+        },
+        {
+          "path": "references/deprecation.md",
+          "tokens": 734,
+          "sha256": "346c90e89e0518e1bccddb41930b70e38f8724eeeff1d333f6e4083c67f4e254"
+        },
+        {
+          "path": "references/dissent.md",
+          "tokens": 734,
+          "sha256": "e46dc4213e744ad95553bdf61587d05cce49494d3d1ca90fa80e8b95ae867a37"
+        },
+        {
+          "path": "references/failure-writeup.md",
+          "tokens": 753,
+          "sha256": "130556867441b49ee3cbff54cb4afc69fcc89a85974882f13934153f2f2f7f61"
+        },
+        {
+          "path": "references/feedback.md",
+          "tokens": 866,
+          "sha256": "f24ac0e536ee0cebbe8748e715d93190468488e180ce289b669e4a4e12afa606"
+        },
+        {
+          "path": "references/growth.md",
+          "tokens": 895,
+          "sha256": "3cb130441fc1ca1621d2aadd09f7fc3c63743f96d457d404a241946d78082717"
+        },
+        {
+          "path": "references/hiring.md",
+          "tokens": 505,
+          "sha256": "d6303de37f34901111a6e5d00ff2c386e41a14f811d4a7a1214007f071481f69"
+        },
+        {
+          "path": "references/interrupt-load.md",
+          "tokens": 457,
+          "sha256": "b9a72b3f44532bf87ebe82e1b08c0da527a5279769cdb433dc8477f5079d387e"
+        },
+        {
+          "path": "references/lead-time.md",
+          "tokens": 754,
+          "sha256": "9d4a79a99cd0b291069e360126f2911727c024fef0935f643bf1b5a90e857b88"
+        },
+        {
+          "path": "references/meeting.md",
+          "tokens": 694,
+          "sha256": "5400e22f845db550eb9713136b5a0856bf68183a4adaedfb8d9dd010e1fde852"
+        },
+        {
+          "path": "references/metric.md",
+          "tokens": 684,
+          "sha256": "cb9a98b2f7e82ae14600a20b923bedb7568abadd0d34a23c1d5e5d7a5b7bffbf"
+        },
+        {
+          "path": "references/motivation.md",
+          "tokens": 520,
+          "sha256": "c22f3ce926d1f80082134b89fcd7b02323c830bb2818cff9d78ca708500ec0c6"
+        },
+        {
+          "path": "references/oversight.md",
+          "tokens": 831,
+          "sha256": "34d91fe3d3e3b5c8fb632738cebf5c2d51727a44a8a13c4e365f0bd267f75c33"
+        },
+        {
+          "path": "references/practice.md",
+          "tokens": 659,
+          "sha256": "6d5a04ca5a236f201f5df9b6231427853f900dae66911f47fdd829a44757c542"
+        },
+        {
+          "path": "references/returned-work.md",
+          "tokens": 755,
+          "sha256": "1a0253742ec766fb5e6d7155868443fab1fc374f1ce464f0efdb3844a955e2fd"
+        },
+        {
+          "path": "references/review-comments.md",
+          "tokens": 715,
+          "sha256": "cbad55865abccded8f14136c230386aff44be1c2bee148af65be73c5c2b7f4fd"
+        },
+        {
+          "path": "references/review-load.md",
+          "tokens": 692,
+          "sha256": "ea5b05d797361a6a9e840e2ee08c1c93ad94af243a97bc283eeb05bfcf9643bb"
+        },
+        {
+          "path": "references/shared-ownership.md",
+          "tokens": 417,
+          "sha256": "45e97c5b505b7d795b1d0ea2914bf2648988d1db95ffae574df35c24d2b46b3e"
+        },
+        {
+          "path": "references/shortfall.md",
+          "tokens": 903,
+          "sha256": "a8ef1f9ff6d85ad600758ae339224dbf7cd7d85aa87afc4200f0a60e4541cd24"
+        },
+        {
+          "path": "references/silence.md",
+          "tokens": 806,
+          "sha256": "a53ce050c0dce3375870f34b8a14d1b73b1857764e317e816432276282c69591"
+        },
+        {
+          "path": "references/skill-upkeep.md",
+          "tokens": 482,
+          "sha256": "657b4b5526a57d7dbd08e345068bae6de3a395432e8559ce1d0b03771fa64379"
+        },
+        {
+          "path": "references/sole-expert.md",
+          "tokens": 794,
+          "sha256": "69555c777313f46476ae6abe46476933fb1eac424db6c9a3da61e189a2b3b35c"
+        },
+        {
+          "path": "references/take-back.md",
+          "tokens": 736,
+          "sha256": "09e3630e6d0ca9572235a1328eb598c8c6d348707e4e7d0c23597134d9a26e07"
+        },
+        {
+          "path": "references/team-shape.md",
+          "tokens": 600,
+          "sha256": "b875ea77b6b58fe359fbaef4b4052b9a6f78f38de59cf915ca5dad7a24779277"
+        },
+        {
+          "path": "references/written-review.md",
+          "tokens": 694,
+          "sha256": "7a40c70f26a371cecfc87b01337942498705a53428d0747ee501ee0519df759b"
+        }
+      ]
+    },
+    {
+      "name": "frontend-engineering",
+      "description": "Use this skill when a browser app shows stale or wrong data, lags while typing, loses input, focus or filters, goes blank after one failure, spins forever, loads slowly, flickers or reports hydration mismatches. Use it to decide where client state lives, how components vary, what to lazy-load, where to render, or whether to adopt micro-frontends. Not for visual design, accessibility or API design.",
+      "status": "candidate",
+      "digest": "2f0b2c2cf167f12a56a8bbe7f78d5440e6f1043d902ac493b491646ce0939176",
+      "contentDigest": "57c02bba49cfb1d6b9ba4ec811db71f5d86ae152ddd7f2fd03c87e720cf16706",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 1816,
+          "sha256": "feeb1ef8dfa938d758107483e865eda7db306c9a13e4a21da8ec31a30cfb5bdd"
+        },
+        {
+          "path": "references/client-split.md",
+          "tokens": 1231,
+          "sha256": "c4f8748fede0c6a29df98f8bfab90deb8204c3781da54ce79490b4027e3d4054"
+        },
+        {
+          "path": "references/code-splitting.md",
+          "tokens": 971,
+          "sha256": "733ff42ed55392fb954d436d56be226cb9b5d368af73119ecec2eb04c162ba73"
+        },
+        {
+          "path": "references/component-api.md",
+          "tokens": 866,
+          "sha256": "ee1a3d11e31ed7d4ace7d21a91dcc9002ed3a47c00218c66ecc3e58d0a61df5c"
+        },
+        {
+          "path": "references/component-files.md",
+          "tokens": 551,
+          "sha256": "0a01ddf9a8023f3ce5edebaa2c08b8242e14bf57cab29b7135a92d7ea7679196"
+        },
+        {
+          "path": "references/data-driven-templates.md",
+          "tokens": 501,
+          "sha256": "ce34ef6764772e7d0cd4a8855b2c8c6efb1b1851ed81a04c47b5563b73ea02c5"
+        },
+        {
+          "path": "references/design-system-docs.md",
+          "tokens": 501,
+          "sha256": "9f2469544b8cb2d27f12b9f5baf40b9bac4154798b92c16c4bd9558140925f78"
+        },
+        {
+          "path": "references/element-identity.md",
+          "tokens": 508,
+          "sha256": "c05370b2b07ff8b91bb9ec0fa8ff1d429457320f83eaf89fc805b17960201aa3"
+        },
+        {
+          "path": "references/enforced-standards.md",
+          "tokens": 597,
+          "sha256": "fec19bf3fb4c2b50321051c337cb12b585cbbf2831863e3e31f3f8d78538a500"
+        },
+        {
+          "path": "references/failure-containment.md",
+          "tokens": 825,
+          "sha256": "6d48ab4e38186a1c87ad9f96c5d960c679b6d4a9a994aebfa8b5a13a0ae42c76"
+        },
+        {
+          "path": "references/first-load.md",
+          "tokens": 969,
+          "sha256": "6647488add0e024416cba5a0ca80aaf37ba9d49bd40ed032f1275c6108dbf06d"
+        },
+        {
+          "path": "references/first-view-resources.md",
+          "tokens": 1064,
+          "sha256": "e7804597d63dde8661379606c810b0f4e61ce3b89749827683be191dec8b002a"
+        },
+        {
+          "path": "references/hydration-mismatch.md",
+          "tokens": 826,
+          "sha256": "c90d4fdb683246c2a43975baa19866137de1a8d43e27feacf1a2d6b10b01b9e7"
+        },
+        {
+          "path": "references/incoming-data.md",
+          "tokens": 1001,
+          "sha256": "9ae8a82fcb835e7319bc3f23e059aceb1fa268ee58c5bc86bd1f42304c7b7290"
+        },
+        {
+          "path": "references/interaction-lag.md",
+          "tokens": 958,
+          "sha256": "c1f18e51dc6c0e7f2a8d0bffa16aab2411d4e65adfe91ac2dd7aa0200727b443"
+        },
+        {
+          "path": "references/late-response.md",
+          "tokens": 792,
+          "sha256": "37170990fa2ee62d18457916d323c78e78177eeb09c78bc6ad2c8d297a7f1230"
+        },
+        {
+          "path": "references/layout-ownership.md",
+          "tokens": 952,
+          "sha256": "62c7430806fa07cc0e731098e00b56da6787bb13da89a805bcf44db706da3f6e"
+        },
+        {
+          "path": "references/logic-separation.md",
+          "tokens": 899,
+          "sha256": "9bb11086370bbe06ab77cc23246fc9ccd6f5460f6fc074c5f726a45f7dba8b11"
+        },
+        {
+          "path": "references/overlays-and-measuring.md",
+          "tokens": 811,
+          "sha256": "560e0db7afe86be892af8b179d53aee2683eb6331f405b91be44b7f2b5d7e73b"
+        },
+        {
+          "path": "references/performance-proof.md",
+          "tokens": 967,
+          "sha256": "ff8b83ab759429688fb0fd0e75f3fc2ab7124224542441dc475988264a690524"
+        },
+        {
+          "path": "references/rendering-mode.md",
+          "tokens": 880,
+          "sha256": "a087b9bdc66a55ce6f4a5981c7598bfebc51f703c0997bbea5c6db9b6c3b09ec"
+        },
+        {
+          "path": "references/request-timeline.md",
+          "tokens": 834,
+          "sha256": "ee9da9c582216d38d27d34d6d0e773b853407c5e2e6100de0486054d67498c20"
+        },
+        {
+          "path": "references/save-order.md",
+          "tokens": 1172,
+          "sha256": "594faa181ff6922601b61e8e605c17e7d7e0f0032720c2d2b41535388ba9792e"
+        },
+        {
+          "path": "references/server-cache.md",
+          "tokens": 997,
+          "sha256": "fff201a25bc646c4e6dcb1c88fd0f1e6638a7b6928c0a10d22e33a37ed14e115"
+        },
+        {
+          "path": "references/state-owner.md",
+          "tokens": 981,
+          "sha256": "433ccb515cb17ac2fab641379f0cbaa1b69a7aaedb950ebc8429da26c3babf87"
+        },
+        {
+          "path": "references/view-states.md",
+          "tokens": 1011,
+          "sha256": "11e92604db73197d0712ca352105f9a96b97efed1c7cb3d085a4f05107aa682d"
+        }
+      ]
+    },
+    {
+      "name": "go-engineering",
+      "description": "Use this skill for any Go work: before starting a Go project, adding a feature, or writing, changing or reviewing even a small function, and for any question about how Go or a Go service behaves, such as leaks, races, hangs, lost errors, memory or JSON. It covers project setup, packages, errors, goroutines, HTTP, database/sql, tests, performance and tooling. Not for repositories without Go.",
+      "status": "candidate",
+      "digest": "e757f70ef41aa3daf0938b7d47a7d2399df9bc735240dcf797ea4570779cea7f",
+      "contentDigest": "b647981cd0dbf55a0818ad93923dd802ecf2b6c1f541484766c409ff6d896059",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 1600,
+          "sha256": "f75cc524c635f316990094f41611c96ffe7dbb3aa3604cb395adeca9c22fb0cd"
+        },
+        {
+          "path": "references/adding-a-feature.md",
+          "tokens": 1053,
+          "sha256": "1144f101bae156a5ef02d2005d1cec02b88087a5e5229914ba001345e0211c6f"
+        },
+        {
+          "path": "references/channels-or-locks.md",
+          "tokens": 1019,
+          "sha256": "ef849c5883e02798e0c5a6baf11ea08523cc6113faa4893ae202a7fb3b85547c"
+        },
+        {
+          "path": "references/errors.md",
+          "tokens": 911,
+          "sha256": "503048d2f8cfeae3d49611afe160ed083d3ff98f1865353d38da2fb78313cfca"
+        },
+        {
+          "path": "references/goroutine-lifetime.md",
+          "tokens": 1077,
+          "sha256": "75a548460f0ac15acaeb7083f1feb0c5870b82c06c61f636fc66e763f9fd7b36"
+        },
+        {
+          "path": "references/http-services.md",
+          "tokens": 990,
+          "sha256": "0c3ae3d5809e37b441b94bc1accff7c4f09c98c375776f6596ab9dfe6676327f"
+        },
+        {
+          "path": "references/interfaces-and-generics.md",
+          "tokens": 688,
+          "sha256": "d711871bab4ec538aa8eea934e6e0e92b47462d9df5ec6b0e49e73fbe0b23463"
+        },
+        {
+          "path": "references/last-look.md",
+          "tokens": 930,
+          "sha256": "df7ee145bd9c998b84f43cd6d6efe5cc1fc82a207730c7cfea845a98ab647a15"
+        },
+        {
+          "path": "references/new-service.md",
+          "tokens": 982,
+          "sha256": "bde65be916aa34f6b14e3942b2763a6283ccfc347c1b099e361739a8b211a75d"
+        },
+        {
+          "path": "references/packages.md",
+          "tokens": 749,
+          "sha256": "21d939633dd4babb95a7dfaee03f1c6fa169f5664e46e56c62191215cc147d81"
+        },
+        {
+          "path": "references/performance.md",
+          "tokens": 743,
+          "sha256": "011495b07345972dcc48f0e13189d43fe85ce14736808862bf4b0989784d91f0"
+        },
+        {
+          "path": "references/runtime-in-containers.md",
+          "tokens": 780,
+          "sha256": "d34350c1de8eba24924e1cddce3fe26796cae5496616f3c8bd726bd31ef0d890"
+        },
+        {
+          "path": "references/stored-data.md",
+          "tokens": 932,
+          "sha256": "3b930e4e4440f01ed1f90b8d15fce01fb002b885248620211ae1682fccc01633"
+        },
+        {
+          "path": "references/tests.md",
+          "tokens": 912,
+          "sha256": "e8f7b17ab7e9ba5ce886c590fd829f1dba29d2b81382649e201f473fe734f01f"
+        },
+        {
+          "path": "references/tooling.md",
+          "tokens": 754,
+          "sha256": "bd2df572e2acab05d0b362fa24f12631ea74f6fc9d544606abb0d0419db567e6"
+        },
+        {
+          "path": "references/untrusted-input.md",
+          "tokens": 1074,
+          "sha256": "e9f309373aa6486536801d138eaad2f17afab3b64dd2a3a12f808717250c721c"
+        },
+        {
+          "path": "references/values-and-slices.md",
+          "tokens": 1084,
+          "sha256": "1fc85aabffcf318afa524266367c40aabd21d476da4e19ee0cd72cca1913dc69"
+        }
+      ]
+    },
+    {
+      "name": "kubernetes-engineering",
+      "description": "Use this skill for any Kubernetes work: before writing, changing or reviewing a manifest, chart or policy, and for any question about how pods or a cluster behave, such as restarts, pending pods, errors on deploy, undo, limits, autoscaling, secrets, access, jobs or volumes. It also covers running a cluster: tenancy, admission, upgrades, recovery. Not for deciding whether to use a cluster.",
+      "status": "candidate",
+      "digest": "316b600943a662d1a9f920c3d54d63282e60b76a3fe30d616557238d747a6210",
+      "contentDigest": "65ac870f9257d790140f6787008b057b6326b2f67ca712beceb27e3c93882d8e",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 1326,
+          "sha256": "3ff7101abb9617b4d135e058db307bf5b95c28a1608690070610e3cda394412c"
+        },
+        {
+          "path": "references/admission-policy.md",
+          "tokens": 865,
+          "sha256": "0d8968ee99938258ad278ab9fe9a96b361c16653c4f347bce00d7c29a6911b6e"
+        },
+        {
+          "path": "references/cluster-recovery.md",
+          "tokens": 731,
+          "sha256": "e375ebe97312d1a364a9b433b7877aa0d1fe618bd214f2e0ecfe641485c60ae0"
+        },
+        {
+          "path": "references/cluster-upgrades.md",
+          "tokens": 735,
+          "sha256": "e820c5644cf238270c5f4cd544e5714aff533681e08fd492a17b101453ecd4e1"
+        },
+        {
+          "path": "references/config-and-secrets.md",
+          "tokens": 808,
+          "sha256": "f9859a2e50233b4bbf4337aa7f1291506be6952ee0c732da6929b9f92e3d685e"
+        },
+        {
+          "path": "references/disruption-and-spread.md",
+          "tokens": 853,
+          "sha256": "2abac550f60918c398a2b6b1e5268234edc3fc1d70eac5f06c35f1cf60715f50"
+        },
+        {
+          "path": "references/jobs-and-schedules.md",
+          "tokens": 822,
+          "sha256": "4e851fb60522921ff6d859495a43930a56909b4261b6b9d75cd04b4b1fe96127"
+        },
+        {
+          "path": "references/manifests.md",
+          "tokens": 684,
+          "sha256": "37eb9724199ba77cd46d279834830b6e8f50150b9ace87ed9a90ea8066ca1717"
+        },
+        {
+          "path": "references/nodes-and-capacity.md",
+          "tokens": 689,
+          "sha256": "b120dcc9570bbc4597d076c305da91edf60e2171e3059ecd9dd6f87011d31c6f"
+        },
+        {
+          "path": "references/pod-wont-run.md",
+          "tokens": 971,
+          "sha256": "8c9f15792e4ac0ecef16ac0bb1eb6fae7dc429a0d593a2836e30ded00ae2857b"
+        },
+        {
+          "path": "references/probes-and-shutdown.md",
+          "tokens": 979,
+          "sha256": "169fe96ebcdce04c8945566bca1f9fe01d4753550016d9b8f9617e8af758f720"
+        },
+        {
+          "path": "references/resources-and-autoscaling.md",
+          "tokens": 999,
+          "sha256": "c7dd0d09b58037dd657e06b022d3acef9337e064196a41992df1d305ce7183ff"
+        },
+        {
+          "path": "references/rollouts.md",
+          "tokens": 813,
+          "sha256": "055dd7fa7a915186b19046c761879a36dca7d0d5f3d6a0bd826077d371907eb4"
+        },
+        {
+          "path": "references/single-instance.md",
+          "tokens": 762,
+          "sha256": "24089e4b576059fa8802a160c3ac02c12b38ecf4e7d8f9405d26ecae91e344b0"
+        },
+        {
+          "path": "references/stateful-workloads.md",
+          "tokens": 762,
+          "sha256": "8458a24a5fd40f62da8d2664747e59595531439669c9bf1db734387a52c2bffc"
+        },
+        {
+          "path": "references/tenancy.md",
+          "tokens": 868,
+          "sha256": "7672481b3d6000edb250a159d5c596e262d2a91210b2bfb74bee1140211087ac"
+        },
+        {
+          "path": "references/workload-security.md",
+          "tokens": 951,
+          "sha256": "8a3ca42df1cbdfa09d7a1174974b95355bdc53d96391830d0455b60c409fc6ec"
+        }
+      ]
+    },
+    {
+      "name": "product-engineering",
+      "description": "Use this skill when deciding whether a feature is worth building, what to cut from a first release, why something shipped and nobody uses it, or whether it worked. Also when stakeholders keep adding scope or disagree, a competitor has something you lack, a request is vague, or you need a brief, roadmap, success metric or product requirements. Not for screen layout or ordering tasks already agreed.",
+      "status": "candidate",
+      "digest": "26891a3c63a3df24b57b290401cd969b084247eea5eedc445a35e060c96e55ca",
+      "contentDigest": "d12dd7ce8b3866be0f6bbc7f7da3819dd767ce85de7fe27272f510ce35b4ba4b",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 1965,
+          "sha256": "5e9db7d893816bf7b35fccc6c7fe01f82ffdface75cdc4b5a995f791aa9b5409"
+        },
+        {
+          "path": "references/cheapest-test.md",
+          "tokens": 851,
+          "sha256": "dd4bb5a0f8c1c4b4622a97bc3acc00ccc4d9516b7d545eaaf83d2092f424a77b"
+        },
+        {
+          "path": "references/choosing-between-ideas.md",
+          "tokens": 721,
+          "sha256": "6d4a092de5d2fc3a457915f9df4fe66227314d7166be56e22524b49ebefb43c6"
+        },
+        {
+          "path": "references/developer-launch-kit.md",
+          "tokens": 543,
+          "sha256": "bf08d0bf74a3411c1200acdb9fde62550bc024cba3af03f82160a81117f2ed9e"
+        },
+        {
+          "path": "references/developer-product.md",
+          "tokens": 866,
+          "sha256": "53ec3c71ae7c79e0c6763a932253cf522a64251ef4067723340947605e20db4e"
+        },
+        {
+          "path": "references/developer-programme.md",
+          "tokens": 473,
+          "sha256": "8176fc2e30588fb34c9cc2ea02efc084495dcb3e937b4cfec7f3bf1dd74e1161"
+        },
+        {
+          "path": "references/engagement-mechanics.md",
+          "tokens": 478,
+          "sha256": "7de12c782dbec473e610c94d0d4bb511bbbb2c7296eba4d5467ac084641eea28"
+        },
+        {
+          "path": "references/first-release.md",
+          "tokens": 668,
+          "sha256": "eae9086bba1a9166af13883e422696afb8734f525601b340c14891cb8e44f74c"
+        },
+        {
+          "path": "references/grading-evidence.md",
+          "tokens": 801,
+          "sha256": "87a23bfee7560e635e68aee29e48eb11b8bcc9494e1f6cd7e10ca5b9d796d4c5"
+        },
+        {
+          "path": "references/low-code-build.md",
+          "tokens": 439,
+          "sha256": "e0715bcd29b69a6f38d034e025a4d187d997869286beffad2a0bedf2de9bb69a"
+        },
+        {
+          "path": "references/mandated-work.md",
+          "tokens": 723,
+          "sha256": "81c0bbc1629e3c7da1299391b23724d90043ec9ea81c9efa9f09539e7232fcc8"
+        },
+        {
+          "path": "references/prototype-fate.md",
+          "tokens": 975,
+          "sha256": "93bb3bec4f90e4722c40e76f2f928a11bfb24d07b249f31f3307c54bf02c2bc7"
+        },
+        {
+          "path": "references/quality-words.md",
+          "tokens": 875,
+          "sha256": "e9a735673ec14c35052c6b223b94b92310628c92c8ff28fa504218236d8c749a"
+        },
+        {
+          "path": "references/reading-results.md",
+          "tokens": 888,
+          "sha256": "1626fa62349a9f62b0c70f7dee49c27aaaceca6c0a042bdccc2a205a7f544544"
+        },
+        {
+          "path": "references/request-names-a-solution.md",
+          "tokens": 677,
+          "sha256": "ed7eaa8fd10c2c01343c49f342c5e9b6ae84ca48c3eda82c9ec5c1938d8c8be4"
+        },
+        {
+          "path": "references/retiring-a-feature.md",
+          "tokens": 817,
+          "sha256": "13d5e457114721e5118b7ae1313dc18d7b9ad8be0d2fa71404dd0b411f57bce3"
+        },
+        {
+          "path": "references/roadmap.md",
+          "tokens": 521,
+          "sha256": "da20049cdf81587204862bf90494c2bc52773b07ee26e2320aac887aa41519bc"
+        },
+        {
+          "path": "references/scope-additions.md",
+          "tokens": 770,
+          "sha256": "6954de0a6fbe94541c3b5e72cf5c57d7b340bb3d51ba5636cc12ca943eb52ab6"
+        },
+        {
+          "path": "references/setting-or-decision.md",
+          "tokens": 842,
+          "sha256": "eb60564a20aa3e7a5bd2c2fb0fb200914d7f9c054d1fe21625f0f002db18b807"
+        },
+        {
+          "path": "references/spec-size.md",
+          "tokens": 885,
+          "sha256": "8fa900c5a6d08a95ac4a300940cee75435958ff650cc8d87ef16f83e619ed996"
+        },
+        {
+          "path": "references/success-signal.md",
+          "tokens": 774,
+          "sha256": "adcf5d405ed34a11ddc2b64f9d60ec3a2d429af7e24a2da83be06c77abc4c4d4"
+        },
+        {
+          "path": "references/team-session.md",
+          "tokens": 544,
+          "sha256": "cb46abea81f1a2b28e86d9b7726e9f9751c625f43462f362b9555bb4de3a908e"
+        },
+        {
+          "path": "references/thin-requirements.md",
+          "tokens": 830,
+          "sha256": "6f5ddfc98ebcbb75d22b568adf6637bf6c445663d6ccd54dc833b8400fa0728d"
+        },
+        {
+          "path": "references/todays-alternative.md",
+          "tokens": 712,
+          "sha256": "38c1ad78f6dc1914b81e3a5e5c6f66a6366b9e045d98aa6d443df5bd332fcc55"
+        },
+        {
+          "path": "references/unproven-bet.md",
+          "tokens": 855,
+          "sha256": "b824ed8d5208bc9e5ad9711acced608603570bc5a3a027f8facb16f03e3bc5b8"
+        },
+        {
+          "path": "references/user-and-business-goals.md",
+          "tokens": 847,
+          "sha256": "4b4d2c8eae91874b9ebb9a49eccd341d797612e5d1a6ca1d338715918c8ec186"
+        },
+        {
+          "path": "references/who-it-is-for.md",
+          "tokens": 726,
+          "sha256": "e292244c40fe061b5ba7d323283a7a7f73bedb89c129cf50a721ef2320c72b7f"
+        },
+        {
+          "path": "references/will-not-fit.md",
+          "tokens": 790,
+          "sha256": "a3c639ee506774816489380d58129424d7a3187633d66babe7e9df8803c45d05"
+        }
+      ]
+    },
+    {
+      "name": "production-engineering",
+      "description": "Use this skill when a live service is down, slow or erroring after a deploy, retries or queues pile up, on-call gets paged too much or not at all, or a rollout, rollback, feature flag, config change, health check, scheduled job or bulk cleanup must be safe. Also for launches, CI/CD pipelines, SLOs, load, telemetry, cloud cost and incident reviews. Not for API contracts or tuning one SQL query.",
+      "status": "candidate",
+      "digest": "17b88bd1c033fad0ee0c00603e75ee61bd8b447622b6483e2558e3f3c2f135b1",
+      "contentDigest": "9dff80aa1aad723352a65e8482e0c864b98f68000cf6084cfd668e31a97e9478",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 2305,
+          "sha256": "20fa9dc0fcf9176928741b2f1f5ee950b51b3af53b1189693bc57aaef0b1c947"
+        },
+        {
+          "path": "references/alert-routing.md",
+          "tokens": 1087,
+          "sha256": "ac090e83a5290028c6ea44b51923526f6dd412f0f9e8863adb1f58e3f3987653"
+        },
+        {
+          "path": "references/backlog.md",
+          "tokens": 895,
+          "sha256": "440f885b758f796089a2c3f9a96748abc02cb5cfb0acd5c22543e0c4b83a9240"
+        },
+        {
+          "path": "references/canary-verdict.md",
+          "tokens": 1048,
+          "sha256": "fd410f5b53c65892609c84dc444ca40130a63bae769aff9cb9a22c133650a24b"
+        },
+        {
+          "path": "references/capacity.md",
+          "tokens": 1004,
+          "sha256": "7a89be3fcbed692712720711f157e3e257355048424e3d42d7e8a3b1e476d2a0"
+        },
+        {
+          "path": "references/delivery-pipeline.md",
+          "tokens": 870,
+          "sha256": "7e562c5013c8b287147e487eedceaae631d064456ccb3c1b2f420ae0d28423ae"
+        },
+        {
+          "path": "references/destructive-jobs.md",
+          "tokens": 1192,
+          "sha256": "cc260213d7d75a0a441c4b53632515cc5642bcac44452738969ca10235200418"
+        },
+        {
+          "path": "references/feature-flags.md",
+          "tokens": 787,
+          "sha256": "18cafce15e5bfa4af5f17696eac8f924795e8129cc56c338ef33dcd8154ceea2"
+        },
+        {
+          "path": "references/health-checks.md",
+          "tokens": 988,
+          "sha256": "92783e6e868737096e977a87f9a0fb4b89990d1e66bb8100808239496f9a043d"
+        },
+        {
+          "path": "references/incident-review.md",
+          "tokens": 765,
+          "sha256": "53c03e5e86981bdbdaea275ed97bc4231e4a9a60435e1ace277689f439d344c9"
+        },
+        {
+          "path": "references/incident.md",
+          "tokens": 1242,
+          "sha256": "af5e1e887844e8c25e313412edc406b19a3eb139535ff18db9adea4d12c53f57"
+        },
+        {
+          "path": "references/latency-mismatch.md",
+          "tokens": 959,
+          "sha256": "05a8a48426322151c67ed6132d7ef34bb7ad47752ec5f6bb0ac873283472b172"
+        },
+        {
+          "path": "references/launch-readiness.md",
+          "tokens": 977,
+          "sha256": "8ad1d06cc824b5080d0b659085abe06c0a88b68b5a960f892654b22196748f8f"
+        },
+        {
+          "path": "references/mixed-versions.md",
+          "tokens": 1035,
+          "sha256": "3851040d1a5653ff7bca6de08388400fe22dbc1be88ee7d849082662953a7f66"
+        },
+        {
+          "path": "references/observability-adoption.md",
+          "tokens": 500,
+          "sha256": "c9b79c6d98fcec85609be73c89d960b1e0dae1862a352ae029ef543c9e6804ea"
+        },
+        {
+          "path": "references/on-call-readiness.md",
+          "tokens": 360,
+          "sha256": "0174ca4475037684aafff744a6dd344ce0a59376bfdc1ee32efed95b8882f1a9"
+        },
+        {
+          "path": "references/opentelemetry.md",
+          "tokens": 440,
+          "sha256": "1ce49a8514633191d4f670105051738b75a1300b84f0dca885d4734f79881154"
+        },
+        {
+          "path": "references/operational-load.md",
+          "tokens": 439,
+          "sha256": "c3b3ca7cd0c032f54a58f2515e2a16db396098ff0743e8ecb4641d3dff551d0f"
+        },
+        {
+          "path": "references/overload.md",
+          "tokens": 997,
+          "sha256": "0d4b17f3b362f98c5f07360f978c3367757c8b3b2e2fc71a8391e2d0d1c51ef9"
+        },
+        {
+          "path": "references/platform-choice.md",
+          "tokens": 566,
+          "sha256": "10cf8162cee8b8821ba653407d1d4de33d30260d903330bd3cb85fdb9ee59ea5"
+        },
+        {
+          "path": "references/resource-cost.md",
+          "tokens": 625,
+          "sha256": "7afaba63cb7af34838901bab03ce0ae82db69ec125f38be1bf86e9b5bb014d59"
+        },
+        {
+          "path": "references/retries.md",
+          "tokens": 986,
+          "sha256": "8b19ac7d1fc4e4bdc768fde84d45321d7b2638d12abaa6c2147fcc845900f255"
+        },
+        {
+          "path": "references/rollback-safety.md",
+          "tokens": 924,
+          "sha256": "b111011687f43448b4d197e5d859eedc87098bdb3dd8e9f38dd6d80c84043caa"
+        },
+        {
+          "path": "references/rollout.md",
+          "tokens": 1025,
+          "sha256": "6b119e891c954c4b57f3e777242b8f2041f2da7b25f7d906c269bc1ae533955f"
+        },
+        {
+          "path": "references/runtime-config.md",
+          "tokens": 783,
+          "sha256": "71ce78dc88368226a087c1a85b865793f6283e6f77116ef5c2532f9d536f2b41"
+        },
+        {
+          "path": "references/scheduled-jobs.md",
+          "tokens": 983,
+          "sha256": "b5a27058aff105cb77a7f5738d203e780506449d4300c5a6496bde4f09297a99"
+        },
+        {
+          "path": "references/service-mesh.md",
+          "tokens": 529,
+          "sha256": "b75396c079b0623a9c2cb64cd5829c6ef362f112944e22d6c6d78319e7f2e54b"
+        },
+        {
+          "path": "references/shutdown.md",
+          "tokens": 781,
+          "sha256": "c10b548a3676b6675ace89473d2c090ddd8e450bda84fc615732321c9adfbb00"
+        },
+        {
+          "path": "references/sidecars.md",
+          "tokens": 656,
+          "sha256": "c5cc1606dff2b446fcfab8c2d9cfda738cc42399a60d4f6cb37fe8b002767ddc"
+        },
+        {
+          "path": "references/silent-failure.md",
+          "tokens": 801,
+          "sha256": "f2fefccdf02b592fa3ac1bd7cb6425d0a8c5d8ff22f67ef7624f581710a1f342"
+        },
+        {
+          "path": "references/single-host.md",
+          "tokens": 392,
+          "sha256": "5e685c01c9d67185b61540d85497f2809ab9871ca6b563619ede8c1efaab6c30"
+        },
+        {
+          "path": "references/slo-target.md",
+          "tokens": 963,
+          "sha256": "6d03571fe9e132b1a6e3ccf29d72273887de11ed5d207b9eed922c185cd2312a"
+        },
+        {
+          "path": "references/slow-dependency.md",
+          "tokens": 979,
+          "sha256": "5aac5d1ad50fd886f1c02fea273fb0b0045895beca73c33ab75b3b8f6bfe32d8"
+        },
+        {
+          "path": "references/telemetry-pipeline.md",
+          "tokens": 408,
+          "sha256": "476e27c0e698bc12acb131e11f530ed4f7ce5e5ad1b26ef04558ad76e2ab31e7"
+        },
+        {
+          "path": "references/telemetry.md",
+          "tokens": 1081,
+          "sha256": "67d9979ccb2ec98accb4debe3cdde98ebc069498f6030e2ab690f367b7df902f"
+        }
+      ]
+    },
+    {
+      "name": "quality-engineering",
+      "description": "Use this skill when deciding what to test or what proof is enough: flaky tests, tests that break on every refactor, bugs shipped despite green tests, mocks or a real database, snapshot updates, coverage targets, risky untested code, or a vague definition of done. Use it for regression tests, test cases, a general bug review and claims that work is verified. Not for test runner or pipeline setup.",
+      "status": "candidate",
+      "digest": "e53dabb26b18b288d3ac1014b53eee3a8dc61f54690a3c99ff68a7a5651e4517",
+      "contentDigest": "80945f118fa0d70e6dd8eeb63c1aa836466c14286c9ce61acbd8b903e93596fa",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 2128,
+          "sha256": "14b97d7b543ebd25a034b8675b3f5f3a7f71c20d7cd70657a171c3d81f1ac7ea"
+        },
+        {
+          "path": "references/acceptance-criteria.md",
+          "tokens": 829,
+          "sha256": "9421bef451dd5a68cd153f0e5e7eecad06de4488c4c91a966e637e0dde238330"
+        },
+        {
+          "path": "references/bug-fix.md",
+          "tokens": 867,
+          "sha256": "ef14b5f3d6af4ecfa6aef5bdf4693b7b8d943883076b31517e1ae7d6e3f7014b"
+        },
+        {
+          "path": "references/database-tests.md",
+          "tokens": 893,
+          "sha256": "d2d3b17df1f4c5624131c6d9f86fb91a33015473d6c65db5bedeb323e23ba34e"
+        },
+        {
+          "path": "references/defect-reports.md",
+          "tokens": 581,
+          "sha256": "f257d376ec513e7c078dff80a69748fee81b0cb0a73de8fed81dc3cae6cd751c"
+        },
+        {
+          "path": "references/expected-values.md",
+          "tokens": 749,
+          "sha256": "fb537037ae636e5a1f30c92906d56225e1fd0db91af843657410997623201e17"
+        },
+        {
+          "path": "references/flaky.md",
+          "tokens": 980,
+          "sha256": "01bd503d2c7721422c8bf11a11c16687285d09148e6abb62b62030db1e057bf7"
+        },
+        {
+          "path": "references/generated-inputs.md",
+          "tokens": 792,
+          "sha256": "b655d65b153861469e9f645319d02f9a541a361d2ab25504774dc181f7581505"
+        },
+        {
+          "path": "references/how-much-proof.md",
+          "tokens": 799,
+          "sha256": "1985e3a49b7f118cd4d64801ea1c046c7101092d4d599077d1fef7d8f12f1d3f"
+        },
+        {
+          "path": "references/input-cases.md",
+          "tokens": 810,
+          "sha256": "ec608835f8c9f50b33d84a34d0c05cdafb64fd058fd1f002fbf4ed19d0ca01c1"
+        },
+        {
+          "path": "references/misbehaving-peer.md",
+          "tokens": 784,
+          "sha256": "e63dc442a3088ff0412d796002cb152958fad3524606dff3a6e83dd741af0e59"
+        },
+        {
+          "path": "references/reading-for-defects.md",
+          "tokens": 696,
+          "sha256": "cd6b6f9c9dd26cd95fe28f46e066b585d72e0c0d41fe4de27a45c2be235084ba"
+        },
+        {
+          "path": "references/real-or-stand-in.md",
+          "tokens": 921,
+          "sha256": "3dcf3800f1386b496d77f9113bbe1077fd33cee8de59df54ef376c1228aa82d4"
+        },
+        {
+          "path": "references/red-after-change.md",
+          "tokens": 1075,
+          "sha256": "5db30ce030ff85db1694c85ad04ddf93517aeb96a75ba99dba084e3d29d0ec3f"
+        },
+        {
+          "path": "references/risk-ranking.md",
+          "tokens": 762,
+          "sha256": "f8dbf27ff2c0aaea08c47ce2a85d0bbd1016c98ea51e18048f05ae64f79ac8c1"
+        },
+        {
+          "path": "references/shipped-docs.md",
+          "tokens": 394,
+          "sha256": "83a2cd83cf04332ad4a29d8a44e685037c7117797b9f88af9cff598d77b90420"
+        },
+        {
+          "path": "references/snapshots.md",
+          "tokens": 696,
+          "sha256": "a1fa47967bb3bc969428169b1ae92a8d11fb4590ac914959403595c823d6031a"
+        },
+        {
+          "path": "references/starting-automation.md",
+          "tokens": 446,
+          "sha256": "ea17b6a534aa03517881214aab35eef2bfac62a11eba01b2a12d9ad8b95be838"
+        },
+        {
+          "path": "references/state-history.md",
+          "tokens": 737,
+          "sha256": "328d977b0616640592fe15e7c88a9af6c63562144306aee7989adfeaeac6718b"
+        },
+        {
+          "path": "references/static-checks.md",
+          "tokens": 428,
+          "sha256": "9638c6ce167ac8af905f72713b614b24672a33e9c9fcfdcf208c2f041d266958"
+        },
+        {
+          "path": "references/test-first.md",
+          "tokens": 545,
+          "sha256": "28c0f8f4c655ecf55e603c7480dc6e0e582389dbcd9937799d939dbfa55221ba"
+        },
+        {
+          "path": "references/test-level.md",
+          "tokens": 989,
+          "sha256": "48c525d783fb5b7d58ffb1604eb2778888997a90012e3c41af5014327a08f7c7"
+        },
+        {
+          "path": "references/test-plan.md",
+          "tokens": 411,
+          "sha256": "fd86ef2b852b7e2e17c3c8a94c4747ce6b89e2566bc4277eceb4d0c59c3ba517"
+        },
+        {
+          "path": "references/test-setup.md",
+          "tokens": 800,
+          "sha256": "5a50eb7225adb8d68ba0c7236a60268b1a5617471bf3b70a9d113f127b72178f"
+        },
+        {
+          "path": "references/test-worth.md",
+          "tokens": 474,
+          "sha256": "91f36e1b7aa3925cff442d95972e41f3b5cdaf50e4d68cec5343dec3bbc613bd"
+        },
+        {
+          "path": "references/time-and-waiting.md",
+          "tokens": 901,
+          "sha256": "2c538a2c3ac7760474d0a794d7e249bbce4ca8236ca45d6f1df1920cde45275d"
+        },
+        {
+          "path": "references/untested-code.md",
+          "tokens": 955,
+          "sha256": "d95405157f68d2e975e15c4463d22e8de532fdb3e67efb795fd26f5fd9a3c2bc"
+        },
+        {
+          "path": "references/volume-and-overlap.md",
+          "tokens": 855,
+          "sha256": "e5c22c6a7dc22ee5a74e4936253900c677db42cbe262224247a8b87fbc57173b"
+        },
+        {
+          "path": "references/what-to-assert.md",
+          "tokens": 768,
+          "sha256": "310be064e7592aed0321755b10a6a37ac792eee11df494082a3bdcc5adae33cf"
+        }
+      ]
+    },
+    {
+      "name": "react-engineering",
+      "description": "Use this skill before adding or changing any React page, component, hook or data fetch, even a small one, and when reviewing or untangling React code. It decides where a file belongs, what may import what, and where state and server data live, and covers effects, keys, re-renders, refs, error boundaries, and server and client components. Not for visual design, or for repositories without React.",
+      "status": "candidate",
+      "digest": "2d4610ed0b42f6ae735c8520d4e2fe7b12ef7f0ff85410e88ffac95be5ac59f6",
+      "contentDigest": "f74d3171185f8860fedd05cc1d6dc5fb38a4a68504192ead5d846d33dc26501c",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 1545,
+          "sha256": "5dbf70b74ed42bff0d6f44278fbc751bb224594aca46a6872b95ec0a96464c90"
+        },
+        {
+          "path": "references/browser-only-apps.md",
+          "tokens": 606,
+          "sha256": "3200c826bcba883d228ab1c13e1767a631518a98c9a2f8426f27adafcc8d94e0"
+        },
+        {
+          "path": "references/component-api.md",
+          "tokens": 1055,
+          "sha256": "4bb0400ab8bc7060c6462cf2c41e301f40086bb4d2bcf1cc9002650e97fa8e07"
+        },
+        {
+          "path": "references/context-and-stores.md",
+          "tokens": 828,
+          "sha256": "1600dcd010f03511ca49e6eb6c9f81d6c2f649015079cf6ac53c56bbbabc7e80"
+        },
+        {
+          "path": "references/data-access.md",
+          "tokens": 1042,
+          "sha256": "7ca52782f6a745364aca60ace32c4fb85dc7f5edbf8e636b733d87e53142c211"
+        },
+        {
+          "path": "references/effects.md",
+          "tokens": 1115,
+          "sha256": "360776614d855f4d688be1e1e1a421e5153b97e27a2b6b8fe3a17d82f163dad1"
+        },
+        {
+          "path": "references/error-boundaries.md",
+          "tokens": 710,
+          "sha256": "cb507427225ea0be26abe7ddb39d431bddd107508f81f0dea5833dedc0f9f719"
+        },
+        {
+          "path": "references/feature-boundaries.md",
+          "tokens": 914,
+          "sha256": "bc89b278a4554e900bc35e1655a987741df363c2c1735c45cb2f114c11b6f370"
+        },
+        {
+          "path": "references/identity.md",
+          "tokens": 963,
+          "sha256": "e3e4b1692e89fbda3cbfd4b4a8cd19b33cfd47b330574d34b9a8f35deebceec2"
+        },
+        {
+          "path": "references/project-layout.md",
+          "tokens": 1057,
+          "sha256": "3ccd424985611b2b62a4070b7a5f4b435d74c6a96507a39a6351ef099aa1a091"
+        },
+        {
+          "path": "references/rerenders.md",
+          "tokens": 1015,
+          "sha256": "c7ab25c01f12a1e1fdca05725c7afd2227561b8963555d9d2d44806b8c5e7e75"
+        },
+        {
+          "path": "references/server-components.md",
+          "tokens": 852,
+          "sha256": "b86e7f506f45a7aff37d12364c702cda8a16b070fbdb03f28a5bee951b4eeffb"
+        },
+        {
+          "path": "references/shared-code.md",
+          "tokens": 764,
+          "sha256": "50eac79c453c188264440e3204ff807b4f9d94d67d8b7d6b32d68467f2a118ad"
+        },
+        {
+          "path": "references/tests.md",
+          "tokens": 595,
+          "sha256": "4b3d16f252b326dd439fd692c0a4e5d8b7f92440c28a8e9f84ec86165aa4573e"
+        },
+        {
+          "path": "references/untangling.md",
+          "tokens": 687,
+          "sha256": "2480493ef1b2ee80aa11788116f6557e72598287b0c2e9767e6893d0ba7d4961"
+        }
+      ]
+    },
+    {
+      "name": "security-engineering",
+      "description": "Use this skill when users can see or change someone else's data, a secret leaked, a vulnerability was reported, or a change touches login, tokens, permissions, API keys, file uploads, personal data, or untrusted input in SQL, shell, HTML, fetched URLs or prompts. Also for 'is this secure?', threat modelling a design, limits on guessing or scraping. Not for outages or writing test plans.",
+      "status": "candidate",
+      "digest": "a7337d7c2e1e9c937d1b4a450ee1514046f1d2ca9ed2b66685a4ead1f28d2217",
+      "contentDigest": "f768c4db5d26b610fa577acfb3425058b90358e8a450ef6840da1b87f9f29b06",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 2375,
+          "sha256": "31338ae715e1a3ed0540df82ee4008e62f7fd5133f6eff0e441ac937fdc34a59"
+        },
+        {
+          "path": "references/abuse-limits.md",
+          "tokens": 933,
+          "sha256": "05616664481770eadb3a4e5107f7840feaee49252d749ed5415d76afa29fb13b"
+        },
+        {
+          "path": "references/advisory-triage.md",
+          "tokens": 309,
+          "sha256": "6b9b5f20837e062fea5663ca75aafaa51590b9d47261dd661e609f91672ce290"
+        },
+        {
+          "path": "references/client-set-fields.md",
+          "tokens": 621,
+          "sha256": "949e1bccd5114f53ed29deeabeb1cbdf2579c61e37cbba31a9c91cfa499bc242"
+        },
+        {
+          "path": "references/cookie-requests.md",
+          "tokens": 863,
+          "sha256": "41b3fc83cf50c5fffa1b24daf443154939c60ef7bccdedab574d037486c75663"
+        },
+        {
+          "path": "references/delegated-access.md",
+          "tokens": 861,
+          "sha256": "3d6075f1c3836feb7997aed98c50946c2beb486ffb69c7ede18bfe81fe44d4ce"
+        },
+        {
+          "path": "references/dependency-choice.md",
+          "tokens": 418,
+          "sha256": "63140e0d8c99a2c25efc5670adf428a81ef65ba8a906bb437cd5c14e39a7ce1b"
+        },
+        {
+          "path": "references/disclosure.md",
+          "tokens": 659,
+          "sha256": "ea221c3c6a7d60773929dcb02f17fbd0f3fb41590b8587671219d17a1c480216"
+        },
+        {
+          "path": "references/encryption.md",
+          "tokens": 819,
+          "sha256": "5c0aa9203cf1708487014f28f0abdc0f9af922b0f28a43af67c3dc1751c41a1c"
+        },
+        {
+          "path": "references/exposed-secret.md",
+          "tokens": 1156,
+          "sha256": "1a976586b3e21ed15a39ef3a49c6ccd2d9ea753b205419bdb8672007c0d60fbc"
+        },
+        {
+          "path": "references/generated-code.md",
+          "tokens": 465,
+          "sha256": "a50ec44d7d73650ec708ef15297b3fc17348a4676af4fda6f2068bac58b012a0"
+        },
+        {
+          "path": "references/guard-failure.md",
+          "tokens": 709,
+          "sha256": "c1b167f0ee467c185d93f748b23813a65f93aa6dd7d695f4dfec4f778fea4f47"
+        },
+        {
+          "path": "references/internal-callers.md",
+          "tokens": 796,
+          "sha256": "f58c77acc44fbf282b8be64a96a8a3ba4e7a5495284803e8c41959c6a1232de0"
+        },
+        {
+          "path": "references/model-input.md",
+          "tokens": 889,
+          "sha256": "af780a62a919deceb8ac274102e186a6d0ee005bd2ba5956391aff81adf7e495"
+        },
+        {
+          "path": "references/native-code.md",
+          "tokens": 643,
+          "sha256": "d5b339359e661c186dd0e1d63ed2066d93c7058671790cf6b5083e92acebcc1f"
+        },
+        {
+          "path": "references/object-access.md",
+          "tokens": 730,
+          "sha256": "94be5356e1a4afd09e6d10011be8425e4cdf67039be8778027196846da1a3536"
+        },
+        {
+          "path": "references/outside-testing.md",
+          "tokens": 572,
+          "sha256": "e2eff763823f6fde28786d18028ea5734b321fbf4b544a871830e14f12afc3cc"
+        },
+        {
+          "path": "references/page-output.md",
+          "tokens": 831,
+          "sha256": "df0a7411d29e6630564450ed94146e58649cda731e61f9ec6060ca2f7fef15cc"
+        },
+        {
+          "path": "references/personal-data.md",
+          "tokens": 746,
+          "sha256": "51be1428b05b5dc9b8755dbf0c67c74a918f51992560f0fd19c975ab454f23e8"
+        },
+        {
+          "path": "references/query-and-command.md",
+          "tokens": 787,
+          "sha256": "5ab48775f79a2a3254d58abd4f09a49c5fe068e48a62cc195a38b413b24dd2fd"
+        },
+        {
+          "path": "references/reported-flaw.md",
+          "tokens": 758,
+          "sha256": "24bb3760f72dca7ed35f72d8e239e4c87c9fc80f41fcc6f939e1a0cb99e03d84"
+        },
+        {
+          "path": "references/route-checks.md",
+          "tokens": 780,
+          "sha256": "20419f9f719a38ddca47e00493051e2d92711202637459629fd6af34e905ad82"
+        },
+        {
+          "path": "references/second-factors.md",
+          "tokens": 741,
+          "sha256": "405731eb8fd4278b25f00b7452e8f2a15ba945a88ef3f3a7e12ba1ce27de2bb2"
+        },
+        {
+          "path": "references/secrets.md",
+          "tokens": 648,
+          "sha256": "10c1809f14d449398ed85729094f8f6db04b34281de6debcc06a1dac2b97243f"
+        },
+        {
+          "path": "references/server-fetch.md",
+          "tokens": 794,
+          "sha256": "6c715094a33b1d3fa8bbe64344316a985a5d8515b6a9b63fb14d79e489237791"
+        },
+        {
+          "path": "references/sessions-or-tokens.md",
+          "tokens": 736,
+          "sha256": "9d50245d1f7f2a4920c55d8de5bc72cd9b64211eb87472f3825014af147cf191"
+        },
+        {
+          "path": "references/shared-cache.md",
+          "tokens": 787,
+          "sha256": "624b41474106c16b45fc1de22fa3d3f90cd0c68577eb7fa21d1eee9d43b59082"
+        },
+        {
+          "path": "references/signed-requests.md",
+          "tokens": 775,
+          "sha256": "3425921f70bef904b914e99d9a98e910b70f6b03f59677cfc8a4228361b8ffcc"
+        },
+        {
+          "path": "references/stored-credentials.md",
+          "tokens": 699,
+          "sha256": "595d21c6d2508c925c9008ade164ca02c6c4937eca536886f833aea7874dc03e"
+        },
+        {
+          "path": "references/threats.md",
+          "tokens": 848,
+          "sha256": "dcc630c08fb6df97f1fb9384d1da2b94a4e453e95c129a5cd3c545e3120f7e0d"
+        },
+        {
+          "path": "references/token-verification.md",
+          "tokens": 782,
+          "sha256": "9713a4f89e7bf6c3874e018e5010f401c6c293573187e89e3f9dd789db8104df"
+        },
+        {
+          "path": "references/transport-and-headers.md",
+          "tokens": 899,
+          "sha256": "6f99593f5cbef8b88d5cf1ba88ab3ea18aa364a89c13972b8f7a882c5bdcf364"
+        },
+        {
+          "path": "references/uploaded-files.md",
+          "tokens": 794,
+          "sha256": "70d5b3e993f15892efb423b3231c1795fb62e86f76991b5dd929e80e92897dba"
+        },
+        {
+          "path": "references/workload-grants.md",
+          "tokens": 740,
+          "sha256": "574791db5bd1a43951bcc2768b1c0835234c5370711d1465fa6b90c8a425e655"
+        }
+      ]
+    },
+    {
+      "name": "software-engineering",
+      "description": "Use this skill when changing code that is tangled, unfamiliar or untested, when a feature does not fit, a refactor broke things, or a review asks to split, merge or generalize code. Use it to find why a bug happens, speed up a slow script, fix a race between threads, judge whether a fix is real, or decide how code should fail. Not for splitting services, public API contracts or live incidents.",
+      "status": "candidate",
+      "digest": "9d21405b06373d725ea12d18f91b6beb7bb2f17df13805e5af089f982f1b0b85",
+      "contentDigest": "50d5552ba751b9697ba6b962e5cfdd8fd6c35d75a5b343701db81864729f5fb9",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 2232,
+          "sha256": "9ad0657e9572d7f5064adb10e43d8b60cb43f3472a20f6943d5abab02eb2af84"
+        },
+        {
+          "path": "references/awkward-interface.md",
+          "tokens": 926,
+          "sha256": "06ac222d22f0fd871d95c1520b7ff45230ba02466944f05983eab31f230a9d68"
+        },
+        {
+          "path": "references/background-work.md",
+          "tokens": 526,
+          "sha256": "6ee2ce89f553111374f7645e951724ab9dcb33927d7ead7806ce7051c382b7f1"
+        },
+        {
+          "path": "references/complexity.md",
+          "tokens": 670,
+          "sha256": "dcbb26a041044ecc271c7c5d9073c215d7183949c9f309b3e5f5298205610863"
+        },
+        {
+          "path": "references/duplicate-code.md",
+          "tokens": 743,
+          "sha256": "beae61532f1e680a8a3397a8fa4fec4b072532aa87c33acd3e2cef8dfc72c503"
+        },
+        {
+          "path": "references/failure-policy.md",
+          "tokens": 1008,
+          "sha256": "86435e8f73ec5d72c8b9a404ef7a7a9c8e55a9da21f8b625e38c9b04e1ac7f2b"
+        },
+        {
+          "path": "references/fix-proof.md",
+          "tokens": 728,
+          "sha256": "495353c9860e9f64c97b67a98daf344194ef2e900242bccc747c7a78360b17e6"
+        },
+        {
+          "path": "references/generated-change.md",
+          "tokens": 429,
+          "sha256": "46874a9f93acefc4b967aae0f15d128dabe341fb9b40031ec37d7be48e2c3ff0"
+        },
+        {
+          "path": "references/how-general.md",
+          "tokens": 792,
+          "sha256": "89e92789301b27322114cecc962e4141bfc2a5de44656d24eb7f67e0e780b273"
+        },
+        {
+          "path": "references/input-checks.md",
+          "tokens": 806,
+          "sha256": "7f1700b0f6e80edd532a8be87247dc6dce2242495697867de5a4f3932c4b881d"
+        },
+        {
+          "path": "references/intermittent-bug.md",
+          "tokens": 818,
+          "sha256": "d1abe89e491a24a7d8895b616139d6151b0859c6401fca193c7ef509713e99fc"
+        },
+        {
+          "path": "references/misfit-change.md",
+          "tokens": 833,
+          "sha256": "b5dfe9492de42cd2b1990054dfafffe1f3234b22351c9832e991c6285e9d28f3"
+        },
+        {
+          "path": "references/naming.md",
+          "tokens": 580,
+          "sha256": "0473d898782130325f72a7a6f1817ab09a983ef3e6d0687fad4ca70186f9e859"
+        },
+        {
+          "path": "references/no-harness.md",
+          "tokens": 869,
+          "sha256": "273d942e4784512900e059281e2800a0a6426042c907057c709309b23aae2d56"
+        },
+        {
+          "path": "references/numbers.md",
+          "tokens": 503,
+          "sha256": "0b53651b0758b437cf10aac102f62becb6e7ec370d744337d1661ff05296b871"
+        },
+        {
+          "path": "references/odd-code.md",
+          "tokens": 695,
+          "sha256": "2371ef7614d4bc4b36350fdeb0310d5afa848c72d9e99e63a861d21c08f35ce8"
+        },
+        {
+          "path": "references/pin-behavior.md",
+          "tokens": 831,
+          "sha256": "a386592bf862fed8bd1c52810571f6b9c6c5714f5c5e27386b3bf01b35944226"
+        },
+        {
+          "path": "references/readable-flow.md",
+          "tokens": 578,
+          "sha256": "6090bd52460f33a69839d35e88e0d45bfdfd1d7d1aae19fba19600ff8322bcce"
+        },
+        {
+          "path": "references/red-step.md",
+          "tokens": 753,
+          "sha256": "38a02d420ee6f8540503dfb4efb95bb6293a106a238cd2d885fc990fa375ebe9"
+        },
+        {
+          "path": "references/reproduce-bug.md",
+          "tokens": 784,
+          "sha256": "65f13478e9cdb6fdfeb259aaf9643c4f45524859ca3aa43bed051b93c0e6c02d"
+        },
+        {
+          "path": "references/rewrite.md",
+          "tokens": 661,
+          "sha256": "dce45eda354fbef15b524892a9961bee5d517374d5b7789f60dbc0e09c06088c"
+        },
+        {
+          "path": "references/shared-state.md",
+          "tokens": 963,
+          "sha256": "ce62f354c384fbc65e158322e1ff223df1d07bdd34bf8d0fd90dc1394a36827f"
+        },
+        {
+          "path": "references/slow-code.md",
+          "tokens": 1012,
+          "sha256": "2cec6afb3a5ef3b05a24e7f13b3182df2a7e4d6463d5aec76cbb6b13a135242a"
+        },
+        {
+          "path": "references/split-or-join.md",
+          "tokens": 703,
+          "sha256": "51eda6ad4f5b038588845f1359962c8e0e2a5fc1a665b7353dcbcc8c4353e874"
+        },
+        {
+          "path": "references/tangled-function.md",
+          "tokens": 790,
+          "sha256": "d2e9478b6c4b3962b74d7d4cb21010dda4edb2b97b0be3deb3c38e2c11b31431"
+        },
+        {
+          "path": "references/unreadable-code.md",
+          "tokens": 848,
+          "sha256": "5e44076d520f4fe82f4e92fffe0ae73c80b33b5ece1d27434ddaa216cb0de36f"
+        },
+        {
+          "path": "references/wide-change.md",
+          "tokens": 959,
+          "sha256": "0ec8b113b1cd81c34aeca4a7e808f07c924a082f2825ef08743d015faf7c3fdf"
+        }
+      ]
+    },
+    {
+      "name": "sql-engineering",
+      "description": "Use this skill for any SQL work: before writing, changing or reviewing a query, table, index or migration, even inside application code, and for any question about how PostgreSQL or MySQL behaves, such as wrong or doubled results, nulls, slow plans, paging, races, locks, isolation, poolers, replicas or recovery. Not for choosing a kind of database, or for other data stores.",
+      "status": "candidate",
+      "digest": "e0c72d99ce816cd4c3fcac041f3cb992e8f365e70fbc64bf4c5cf166385df467",
+      "contentDigest": "ab625e8574f5759eb664767e3e2391c5abf78f7fbf43f33dd6bf2e077a89c14d",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 1300,
+          "sha256": "47e207165cb6d23d84e1cbc45c23c9ce7612175a692a19f7a24ab770d9e47c0c"
+        },
+        {
+          "path": "references/concurrent-writes.md",
+          "tokens": 855,
+          "sha256": "dd611ef23f1e35351dc09d23f967648b4aa4daafc839808cd7f2c5644ec28066"
+        },
+        {
+          "path": "references/indexes-and-plans.md",
+          "tokens": 815,
+          "sha256": "6383f5fd337f4325c834fd3f39a5850a4545ad6a80ae5a14828b54a47f5dfa95"
+        },
+        {
+          "path": "references/mysql-locks.md",
+          "tokens": 737,
+          "sha256": "eb50d698fc1178d4d566f21dcf24739f2ca60da4ee2f0cf9a87daaffc5d79ac6"
+        },
+        {
+          "path": "references/mysql-recovery.md",
+          "tokens": 713,
+          "sha256": "819f592816943e4ffde91a4913d6daa24da2751d87b2b617cfb63d59db9f840e"
+        },
+        {
+          "path": "references/mysql-schema-changes.md",
+          "tokens": 664,
+          "sha256": "5f082a63c42bd8e3f4bfc4e4b8e81de4aade8df8f1d692286f6fdecfd1183eb5"
+        },
+        {
+          "path": "references/mysql-writes.md",
+          "tokens": 842,
+          "sha256": "7cdc75e35f8026bb3b413028790d3f85f87fdd0e80be5e93336d4479acac80ee"
+        },
+        {
+          "path": "references/nulls.md",
+          "tokens": 724,
+          "sha256": "0f1f71ca2fcccbae1445b4113262cbb4e8881395c7b0a41872c1c0b10ece2d92"
+        },
+        {
+          "path": "references/paging.md",
+          "tokens": 857,
+          "sha256": "243138fae0cb973e38545ec12afdf708398483b3636315dd63e92986823af707"
+        },
+        {
+          "path": "references/postgres-locks.md",
+          "tokens": 833,
+          "sha256": "1f2296121c75741f2c858296fba72f81dac74b3559b784db00c25016d50025b3"
+        },
+        {
+          "path": "references/postgres-recovery.md",
+          "tokens": 715,
+          "sha256": "682988e2d331c2817d21a273d4f46e59160dcd75966676f12fef6ada00c215a3"
+        },
+        {
+          "path": "references/postgres-schema-changes.md",
+          "tokens": 829,
+          "sha256": "cc7ea7cd9b9885f0b07f1707a43565bfb332332430c80c4194d00afa879111e8"
+        },
+        {
+          "path": "references/postgres-sessions.md",
+          "tokens": 721,
+          "sha256": "8955d7a11998574b7bfaad60bd74206dfed26b61aefce6f30078b7ef046d687a"
+        },
+        {
+          "path": "references/postgres-writes.md",
+          "tokens": 753,
+          "sha256": "6272fb81b06a2a85f859179f75e4727a809cd24d8443a8e590be82e5dfbfb6d4"
+        },
+        {
+          "path": "references/query-review.md",
+          "tokens": 745,
+          "sha256": "6c61e345a6e184b23db8dddaedbca6eeb612dde18ae32eef7cc5c382d0267109"
+        },
+        {
+          "path": "references/result-grain.md",
+          "tokens": 767,
+          "sha256": "16bb23e067575871463e36cefb13b5d7bda9611081c6f6711f4c417ef624ea12"
+        },
+        {
+          "path": "references/schema-changes.md",
+          "tokens": 761,
+          "sha256": "0b166121e6d569838ccd8dc59a95517dac3585c9685224aa4b2ffb1938cc33c3"
+        },
+        {
+          "path": "references/table-design.md",
+          "tokens": 885,
+          "sha256": "c4410764cf526ae376340b77de84ed8c82e85bb00ba806ff04a300defd31f533"
+        }
+      ]
+    },
+    {
+      "name": "systems-engineering",
+      "description": "Use this skill when choosing monolith, modules or microservices, splitting or merging services, reviewing an architecture or design record, or when services must deploy together, share tables or data, call in slow fragile chains, or leave an order half done. Also for sagas, event flows, shared libraries, gateway logic and single-instance jobs. Not for one service's internals, schema or API design.",
+      "status": "candidate",
+      "digest": "41c23a5bf150b5029798ec3d091007249317355d5cb781078223003428b859a2",
+      "contentDigest": "865d8bdf1acc0412739dd8499eadb58908b9af2e6da0b8b2f1fd7df03224bc56",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 2078,
+          "sha256": "d57686ee41aaa12a4973d2fb75272ce4326ed82c3deb0c4b7475e60f9351704d"
+        },
+        {
+          "path": "references/boundary-checks.md",
+          "tokens": 1008,
+          "sha256": "91bc6b6bf6f643d6c76d054c69d331e19e4e6c09f114514ba684739b70a136b9"
+        },
+        {
+          "path": "references/break-up-sequence.md",
+          "tokens": 987,
+          "sha256": "25497d6b78f46045781ac73281de3b6466521b1e4143bbe30b37d0b2245567de"
+        },
+        {
+          "path": "references/build-or-buy.md",
+          "tokens": 478,
+          "sha256": "0061a8baa024d9df26fa9f18db248deb37ec813b236b897765ba5052579edc18"
+        },
+        {
+          "path": "references/call-chains.md",
+          "tokens": 963,
+          "sha256": "5f99d2ef5bf217a95374360aaee038a6832ae6ab435be89e87a7634c21b4fc8d"
+        },
+        {
+          "path": "references/compare-options.md",
+          "tokens": 1009,
+          "sha256": "7ce76cef0c68d570c187a874c467be762b7cc13ae6c862aa70c51eed9fde5432"
+        },
+        {
+          "path": "references/coupling-strength.md",
+          "tokens": 825,
+          "sha256": "38b922b747eb5210e7ddfea5b6416051e1cdb15df77ca4af76ed678ff3c1eb58"
+        },
+        {
+          "path": "references/cross-service-queries.md",
+          "tokens": 788,
+          "sha256": "4fd3c6dcacbd14728914f0972db6bd96394347488a8f0c173ec7c9f6f492ee8d"
+        },
+        {
+          "path": "references/cross-service-reads.md",
+          "tokens": 887,
+          "sha256": "92048b8125bbb89d17f6878017511fe888f1e1cb008ecded4a814ef2bec42d04"
+        },
+        {
+          "path": "references/derived-stores.md",
+          "tokens": 1041,
+          "sha256": "2405de9a75263154cfadf1358c1c5a129e80af3cbea3b38fc86e67baccdb237e"
+        },
+        {
+          "path": "references/hosting-migration.md",
+          "tokens": 465,
+          "sha256": "beb838aa68f1b06fec73f7dbd1070e7c97881409b7f81f2c2dfa078aeeec340c"
+        },
+        {
+          "path": "references/intermediaries.md",
+          "tokens": 906,
+          "sha256": "6da5fc2bda7d7460daff8fc4746bf17dbb3abe38475021adba09672a2eaea5a3"
+        },
+        {
+          "path": "references/large-scale-structure.md",
+          "tokens": 451,
+          "sha256": "ef569e81cc03a6e7d561da6f5159daaaa2ee99f2f7b223cfc590f9b1aa72a488"
+        },
+        {
+          "path": "references/message-channels.md",
+          "tokens": 913,
+          "sha256": "1894a99495523c798afeae64a77ef3e18c90e2b42c1b666d541f023a2a8bed07"
+        },
+        {
+          "path": "references/one-or-many.md",
+          "tokens": 1051,
+          "sha256": "ecbdc0f35cfcfe9c3f80c944cfc2656c8a14ae94bc6c9669bd6781342d5c2132"
+        },
+        {
+          "path": "references/queue-workers.md",
+          "tokens": 566,
+          "sha256": "52de0b790f9ed897c2548c96ffa2e3ad56b1d1b723e2bf54d763475ba33c49ab"
+        },
+        {
+          "path": "references/release-together.md",
+          "tokens": 774,
+          "sha256": "22bb7d490f5ada519e6faf27cbf0e619c8eba55cd10ab2af1bd1d3fa10f677f8"
+        },
+        {
+          "path": "references/risk-review.md",
+          "tokens": 465,
+          "sha256": "b34c9247f23157cccd3df541e99ae9a9182dd4ed5d07791b9ce7efe700774ba8"
+        },
+        {
+          "path": "references/scale-out.md",
+          "tokens": 1003,
+          "sha256": "ae753ad816f137faba384e76e3b5189237d985b23c5e19c70cd03bad3aa22e15"
+        },
+        {
+          "path": "references/shared-code.md",
+          "tokens": 858,
+          "sha256": "8507a756a51754465d20c46805c526d88dc9e93caeb3467254b29346330fa2f9"
+        },
+        {
+          "path": "references/shared-database.md",
+          "tokens": 720,
+          "sha256": "9019b21d71eb974e681317a2cb8e470fa5d5fc67710116cadc66891cc89a5985"
+        },
+        {
+          "path": "references/shared-writers.md",
+          "tokens": 845,
+          "sha256": "ec645ce3a95959a032f5992f0d2a6b9239090edf92e443306a72a97aaa4d43f0"
+        },
+        {
+          "path": "references/single-active-owner.md",
+          "tokens": 1263,
+          "sha256": "646abfefcab174b7d2eaec7939131e67135776018bf02d58ea8ef790329d12a6"
+        },
+        {
+          "path": "references/split-or-merge.md",
+          "tokens": 805,
+          "sha256": "865ab1aa2dbd5be18b5360fad227cc82475dcc7b10f3ca3a0e955f06e46a4a19"
+        },
+        {
+          "path": "references/team-ownership.md",
+          "tokens": 516,
+          "sha256": "6c15a4f64455e6fcbeb58fada1e8b1e63d5558e6c71a8a303db6e51c45cb8b1f"
+        },
+        {
+          "path": "references/workflow-coordination.md",
+          "tokens": 779,
+          "sha256": "15cf253105d3d248d5826d643c9683fa6dbd35c54e941366511ac3157b13e64d"
+        },
+        {
+          "path": "references/workflow-guarantees.md",
+          "tokens": 1038,
+          "sha256": "69afbc7cdd429c7468152f68b0129ca5a0491a3016c9d60fb1006b0d107561e2"
+        },
+        {
+          "path": "references/workflow-recovery.md",
+          "tokens": 1044,
+          "sha256": "9d608126a79295b7423af8aeb788c5465deb2c623d6bcb61a681bba0e0d6f856"
+        }
+      ]
+    },
+    {
+      "name": "typescript-engineering",
+      "description": "Use this skill for any TypeScript work: before writing, changing or reviewing types or code, even a small function, and for any question about types, casts, unknown data, strictness, tsconfig, modules, declaration files, published types or slow checks. It covers modelling data, parsing at the edge, narrowing, generics and moving JavaScript over. Not for JavaScript without types.",
+      "status": "candidate",
+      "digest": "e9170820e21cc591f3d1d1aa0a00fd74f47e87366635c1f91c04561e2e9913f5",
+      "contentDigest": "16b90873ec1cf94bc4d993d2bb8c66f20122070f05a21dbb24104a5ce10ae8e3",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 1150,
+          "sha256": "334fd5b06b85454ef8cc54a54f325a36286820e72705baa6a806c221978f72c5"
+        },
+        {
+          "path": "references/annotations.md",
+          "tokens": 869,
+          "sha256": "41d394b639957ed9aa55e282573c82dd214b8cf2cf688ef47a6ce34dc316539f"
+        },
+        {
+          "path": "references/boundary-parsing.md",
+          "tokens": 903,
+          "sha256": "a96af5a498ade9f8ed087bcb2850113f5d7707fdd46bbae3036e73064822e9e5"
+        },
+        {
+          "path": "references/check-speed.md",
+          "tokens": 693,
+          "sha256": "5186a1fd6f71df4fb4b79292bb4ab356a4bcc6976fe8c0169b2c0670b26de7e8"
+        },
+        {
+          "path": "references/compiler-options.md",
+          "tokens": 872,
+          "sha256": "00f4d0563a143f692d1528316b54a925cff9f742418fc5b5f8cd94b9383cce35"
+        },
+        {
+          "path": "references/escapes.md",
+          "tokens": 942,
+          "sha256": "7f1f2f047bb9ea536c31afec7267d7a0d94eee9c8d3f291e4d3931f057f559a2"
+        },
+        {
+          "path": "references/generics.md",
+          "tokens": 793,
+          "sha256": "e879f2eacab3255a2288ced3bdd15d8fedbb4548d06de37994fc1158561173ab"
+        },
+        {
+          "path": "references/migration.md",
+          "tokens": 766,
+          "sha256": "ba9f0735b959966d82ff78aac537ff4f6d82a747758b676ece6dad4ce7ba752b"
+        },
+        {
+          "path": "references/public-types.md",
+          "tokens": 817,
+          "sha256": "9dfb5bb820beb151cb406871ddbc4649cf84aa2f216836d63917b29d33866ede"
+        },
+        {
+          "path": "references/state-models.md",
+          "tokens": 918,
+          "sha256": "dd315847845dd169dfe150f56ec97317d2b7e9d4f64ab0bd0ff4e14a8668e4aa"
+        }
+      ]
+    },
+    {
+      "name": "ux-engineering",
+      "description": "Use this skill when people get lost or stuck on a screen, abandon a form or checkout, click the wrong row, miss an update, or say a page looks busy, flat or off. Use it to review layouts, forms, error text, confirm or undo, loading and empty states, navigation, keyboard and screen reader access, contrast, or a pre-ticked option. Leave component code and client state to frontend work.",
+      "status": "candidate",
+      "digest": "84839dc2e359091e4c3821a64d207c6e16074dc24bfc6b38d4dfd76ecba045b0",
+      "contentDigest": "fa33ceb6e6f88fd2f6de043c72e8f1237b9aedde8def742242b13b373e354132",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "tokens": 2045,
+          "sha256": "b422a2eef05fc67c728616d7fab68bbaeeca85c5b88ed5d520f82644c071e3b2"
+        },
+        {
+          "path": "references/accessibility-floor.md",
+          "tokens": 1257,
+          "sha256": "f158705950d77fc3c6bab0c7d5adfc4a44da356a9537c4e75bed1cd639748da3"
+        },
+        {
+          "path": "references/automation.md",
+          "tokens": 379,
+          "sha256": "ff704b7e660f184ddc5365d785f71a8e7855958d24647ab0b2fdd91279954c1e"
+        },
+        {
+          "path": "references/bulk-actions.md",
+          "tokens": 841,
+          "sha256": "42853aea1bec8618d688ff837eebf4b7763fbf46cd1f7a3ee254c2d56c6a5cd6"
+        },
+        {
+          "path": "references/conversation.md",
+          "tokens": 287,
+          "sha256": "21a01a4fc541fd644448fd117122602fa7fd6948a52426ddf31095b1a03ff024"
+        },
+        {
+          "path": "references/css-colour.md",
+          "tokens": 441,
+          "sha256": "1627ce7c8c2a56949547e51fd2c456bfacc401a51a472790bdb293721dcefa5c"
+        },
+        {
+          "path": "references/decoration-and-depth.md",
+          "tokens": 602,
+          "sha256": "a3392a32dc81dd259d8495356065c683bc71187155f928e05eb8153c0417efab"
+        },
+        {
+          "path": "references/defaults-and-pressure.md",
+          "tokens": 1067,
+          "sha256": "c5a2e742295de4fbbf565f1b20f654931ca3a0e7c356fc7268f62630f1aaf516"
+        },
+        {
+          "path": "references/dense-tools.md",
+          "tokens": 778,
+          "sha256": "e28970b95b99b767f9b1b495ee892778f0bc27c5f0476df0e14f8805f6d38512"
+        },
+        {
+          "path": "references/design-principles.md",
+          "tokens": 348,
+          "sha256": "4da5de598a3de8ea0d1943878a3d57038acf1263ab0ede3796b68ea87c783318"
+        },
+        {
+          "path": "references/disputed-design.md",
+          "tokens": 1248,
+          "sha256": "2f514b45211851cb247ebcbbd9a9f20b23659bdf37e16c02eaa62145b3ecffdb"
+        },
+        {
+          "path": "references/emphasis.md",
+          "tokens": 1005,
+          "sha256": "1c3a0eb9931f154304462cab51813aa641e5907efd29631935878b84172b7fea"
+        },
+        {
+          "path": "references/failing-screen.md",
+          "tokens": 1074,
+          "sha256": "8920ca62c5c468438bb1620b3a1c84f49f341af038e97233bb8d74dc58ef96c2"
+        },
+        {
+          "path": "references/form-controls.md",
+          "tokens": 1037,
+          "sha256": "e3a0736bbdbda11de6ad10255407cb4e5804578b472dc2616841cd2efc7b2df2"
+        },
+        {
+          "path": "references/form-errors.md",
+          "tokens": 894,
+          "sha256": "5bfadb3c76dca5c7e8802e01a80fc6afc0bddffe56f7f1f0752a442c73f5aa51"
+        },
+        {
+          "path": "references/form-questions.md",
+          "tokens": 944,
+          "sha256": "c1876ccbc133129424849f0ea1dab2569f2604d238479dee7efa388486d05a08"
+        },
+        {
+          "path": "references/interface-text.md",
+          "tokens": 641,
+          "sha256": "ffc340a5219e8d5b060f296653a06ee0e75a8a9ded9be96997480c330882ebf5"
+        },
+        {
+          "path": "references/landing-page.md",
+          "tokens": 501,
+          "sha256": "d8788f461ef4aa703b63f6941186981eeece29359981ff117b1f776908dd4aea"
+        },
+        {
+          "path": "references/long-task.md",
+          "tokens": 841,
+          "sha256": "271fb19109e0d06c7a8423ab22bc01d79e368d99a1771714f96f6525dd8c6554"
+        },
+        {
+          "path": "references/navigation.md",
+          "tokens": 824,
+          "sha256": "ab1f5114624e754597ee434666fbf0dfaa4c535dfae481bca211d458e2abc245"
+        },
+        {
+          "path": "references/optimistic-results.md",
+          "tokens": 857,
+          "sha256": "287db899792a73739635ab3e7acfab0ec9c37bfc5b6f3498472253b80a7163d1"
+        },
+        {
+          "path": "references/real-content.md",
+          "tokens": 1113,
+          "sha256": "51913809689c480d61f070bbd001c35b7a8ee9d82aec351adfc22b2ac7a54eef"
+        },
+        {
+          "path": "references/results-list.md",
+          "tokens": 868,
+          "sha256": "811c312647643b0f9ebe633d504ee0e71d299a6758269bf00f584b5828721a82"
+        },
+        {
+          "path": "references/risky-actions.md",
+          "tokens": 1013,
+          "sha256": "bb85324fa3fc1672901a48f948b6dd4e288ff069f22e716e8dda4bb27042d6ee"
+        },
+        {
+          "path": "references/spacing-and-scale.md",
+          "tokens": 1014,
+          "sha256": "ec64439b3ee0dfd2f037cabef8170ad14c62e1a35707d2256ab9cd992e040cc1"
+        },
+        {
+          "path": "references/states.md",
+          "tokens": 972,
+          "sha256": "a688d186d4af366ddef832363227200d8a1dbcd469655e9c5411b11ecfc0d915"
+        },
+        {
+          "path": "references/teaching-content.md",
+          "tokens": 381,
+          "sha256": "bff5daab51237c1f98b9f5f72224cb826b9305fe223e8965d58536133e998c87"
+        },
+        {
+          "path": "references/typography.md",
+          "tokens": 573,
+          "sha256": "3db33b30cb344db98621fb0c69ce4a008f604c58404706cd203ac283a8f9dfd2"
+        },
+        {
+          "path": "references/unnoticed-change.md",
+          "tokens": 839,
+          "sha256": "19c1e03c317a7af083b3850a103bbc6a7ac646e69004bea4c1def06bf411e5b3"
+        },
+        {
+          "path": "references/waiting.md",
+          "tokens": 857,
+          "sha256": "9784e43dc984376c396e0552874c4ebf95a03563e65076903c426694c3de4e29"
+        },
+        {
+          "path": "references/web-forms.md",
+          "tokens": 990,
+          "sha256": "08e4f6a0a8c59ed0ffb86995f15443ae2faf998cae42331deff90aaf8ca44fd9"
+        },
+        {
+          "path": "references/what-to-show.md",
+          "tokens": 740,
+          "sha256": "ae2276321ad88831175b4399338785230f93486fbddc163c68a3d74b039d3cae"
+        }
+      ]
+    }
+  ]
+}

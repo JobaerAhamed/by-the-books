@@ -1,0 +1,44 @@
+{
+  "name": "by-the-books",
+  "description": "Portable engineering skills for coding agents, built from one source of truth. Experimental.",
+  "owner": {
+    "name": "Jobaer Ahamed"
+  },
+  "plugins": [
+    {
+      "name": "by-the-books",
+      "source": "./skills",
+      "skills": [
+        "./ai-engineering",
+        "./api-engineering",
+        "./data-engineering",
+        "./delivery-planning",
+        "./domain-engineering",
+        "./engineering-leadership",
+        "./frontend-engineering",
+        "./product-engineering",
+        "./production-engineering",
+        "./quality-engineering",
+        "./security-engineering",
+        "./software-engineering",
+        "./systems-engineering",
+        "./ux-engineering"
+      ],
+      "description": "Portable engineering skills for coding agents, built from one source of truth. Experimental.",
+      "license": "MIT"
+    },
+    {
+      "name": "by-the-books-stack",
+      "source": "./skills",
+      "skills": [
+        "./go-engineering",
+        "./kubernetes-engineering",
+        "./react-engineering",
+        "./sql-engineering",
+        "./typescript-engineering"
+      ],
+      "description": "Skills for one technology each, to add beside by-the-books: go, kubernetes, react, sql, typescript. Experimental.",
+      "license": "MIT"
+    }
+  ]
+}

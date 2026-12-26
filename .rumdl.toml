@@ -1,0 +1,15 @@
+# Markdown lint. A rule is off where it fights how this repository writes.
+[global]
+exclude = ["skills/**", "site/**", "node_modules", "dist", ".btb", ".claude/worktrees"] # the first two at the root only: shared/site/skills is written by hand
+disable = [
+  "MD013", # Line length: a paragraph is one line, so a diff shows the sentence that changed.
+  "MD033", # Inline HTML: the README banner needs <picture> to follow the colour scheme.
+  "MD036", # Bold line as a heading: references use them to group lines under one title.
+  "MD038", # Space inside a code span: program output such as `wrote  ` is quoted exactly.
+  "MD041", # First line a heading: templates and frontmatter files open otherwise.
+  "MD071", # Blank line after frontmatter: principle files have none and the build ignores it.
+]
+
+[per-file-ignores]
+# Holds outside guidelines word for word.
+"AGENTS.md" = ["MD031", "MD032", "MD040"]

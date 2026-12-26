@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["-e", "const [, hook] = process.argv; if (require('node:fs').existsSync(hook)) import(require('node:url').pathToFileURL(hook));", "${CLAUDE_PROJECT_DIR}/tools/stop-hook.ts"],
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

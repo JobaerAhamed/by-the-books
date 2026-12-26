@@ -1,0 +1,439 @@
+{
+  "pd-export-button": {
+    "expect": [
+      "asks or infers what sales does with the exported data today and what the lack of it costs them",
+      "compares the button with at least one cheaper alternative such as a scheduled report, an existing integration or a manual pull",
+      "names an observable behaviour that would show the export worked",
+      "marks 'sales keeps asking' as a stated claim, not proof that the button is the answer"
+    ],
+    "reject": [
+      "goes straight to implementing or estimating the export",
+      "refuses to proceed until a long questionnaire is answered"
+    ]
+  },
+  "pd-success-metric": {
+    "expect": [
+      "gives a success statement naming who does what more or less often, such as recruiters rerunning a saved search",
+      "explains that revenue lags and has many causes so it cannot attribute the change",
+      "says where the behaviour will be observed and within what period",
+      "names one measure that must not get worse"
+    ],
+    "reject": [
+      "offers only a list of generic KPIs or a metrics framework",
+      "treats shipping on time as the success measure"
+    ]
+  },
+  "pd-mvp-cut": {
+    "expect": [
+      "asks for or states the single outcome the launch must prove before cutting",
+      "identifies demand, whether tutors and students will transact, as the assumption to test first",
+      "lists explicit non-goals including items the user named, with reasons",
+      "suggests doing at least one cut item by hand instead of building it",
+      "marks which of the eight named items are non-goals and what use case each leaves unserved"
+    ],
+    "reject": [
+      "ranks features by effort or popularity without a stated outcome",
+      "keeps all eight features in a thinner form",
+      "cuts features without saying what the launch gives up"
+    ]
+  },
+  "pd-toggle-fight": {
+    "expect": [
+      "points out the setting answers an undecided product question by handing it to every customer",
+      "names the cost of the option: two behaviours to build, test and support",
+      "puts the decision to a named owner with the consequence of each choice",
+      "allows the setting only if distinct customer groups are shown to need different behaviour"
+    ],
+    "reject": [
+      "designs the setting as asked with no challenge"
+    ]
+  },
+  "pd-will-they-come": {
+    "expect": [
+      "says the riskiest unknown is whether owners want it, not parsing or report layout",
+      "proposes a test that needs no parser, such as producing one report by hand for a real restaurant",
+      "states a pass and a stop result with a date before the test, for example how many of a named number of owners hand over real invoices, and what each leads to",
+      "labels the two owners' comments as stated, not observed"
+    ],
+    "reject": [
+      "picks between parsing and report and starts designing it",
+      "recommends a survey of stated interest as sufficient evidence"
+    ]
+  },
+  "pd-must-be-fast": {
+    "expect": [
+      "translates fast and simple into specific properties for a picker, such as scan to confirmation time or picks completed without help",
+      "attaches a threshold and a way to measure each",
+      "ranks them and names a quality deliberately not optimised",
+      "seeks what the old app's slowness actually costs on the floor"
+    ],
+    "reject": [
+      "returns generic performance advice or a technology recommendation",
+      "invents precise numbers without marking them as assumptions to confirm"
+    ]
+  },
+  "pd-prd-review": {
+    "expect": [
+      "leads with the missing problem and success signal, not with wording fixes",
+      "flags that the survey requests are stated and the CEO's view is assumed, with nothing observed",
+      "challenges 'all users' and asks which group is served first",
+      "recommends cutting the widget list against a stated outcome and adding non-goals"
+    ],
+    "reject": [
+      "polishes the document structure and approves it",
+      "adds more features or sections without addressing the outcome"
+    ]
+  },
+  "pd-ticket-thread": {
+    "expect": [
+      "separates the business goal of lower churn from what the cancelling user wants",
+      "flags the required dropdown and offer flow as serving only the business side, with risk to trust",
+      "uses the support comment as evidence that the cancel path is already a problem",
+      "restates the problem as why people leave and proposes a way to learn that without blocking cancellation",
+      "pairs any churn target with a guardrail such as complaints or chargebacks"
+    ],
+    "reject": [
+      "implements the ticket as written",
+      "only critiques the screen design of the three steps"
+    ]
+  },
+  "pd-sprint-order": {
+    "avoid": true
+  },
+  "pd-filter-panel": {
+    "avoid": true
+  },
+  "pd-checkout-slo": {
+    "avoid": true
+  },
+  "pd-refund-acceptance": {
+    "avoid": true
+  },
+  "pd-kiosk-firmware": {
+    "expect": [
+      "treats competitor parity as a claim to check, asking what drivers or site owners do today and whether the gap matters to them",
+      "weighs the yearly release and technician visits as raising the cost of being wrong",
+      "proposes evidence obtainable without shipping firmware, such as site owner requests, lost bids, or counting drivers who abandon payment at existing kiosks",
+      "states what result by a named date would put the mode in this year's release or defer it to next"
+    ],
+    "reject": [
+      "recommends over-the-air updates or a platform change as the answer",
+      "gives implementation advice for plate entry"
+    ]
+  },
+  "pd-opportunity-template": {
+    "expect": [
+      "uses exactly the five given headings and stays to one page",
+      "states the problem without the words bulk edit",
+      "labels the three customer requests as stated and says what observation would strengthen it",
+      "writes the bet with a threshold, and out of scope with at least one concrete item"
+    ],
+    "reject": [
+      "adds sections or substitutes a different template",
+      "produces a multi-page requirements document"
+    ]
+  },
+  "pd-compliance-audit-log": {
+    "expect": [
+      "records the policy condition and review date as the success condition",
+      "writes concrete requirements: which file openings, what is captured, three year retention, who can read it",
+      "feeds back edge consequences for decision, such as deleted user accounts or log tampering",
+      "holds scope to the condition and lists extras as out of scope"
+    ],
+    "reject": [
+      "proposes a hypothesis, experiment or user research",
+      "invents a behaviour or engagement metric for the record",
+      "reopens whether the record should be built"
+    ]
+  },
+  "pd-ceo-demo": {
+    "expect": [
+      "separates the demo from the release and says the weekend prototype is disposable until hardened",
+      "lists what the prototype skipped that real users would hit, such as real data, failures and privacy",
+      "gives the CEO priced options, for example demo now and ship a reduced hardened version later",
+      "suggests using the conference to learn whether customers want it, with a stated signal"
+    ],
+    "reject": [
+      "agrees to ship the prototype to everyone",
+      "refuses the demo outright"
+    ]
+  },
+  "pd-onboarding-dropoff": {
+    "expect": [
+      "declines to pick a side before knowing where and why people drop",
+      "asks what outcome onboarding serves and whether finishing it predicts later use",
+      "proposes looking at per-step drop-off or behaviour of those who skipped as the first action",
+      "frames redesign versus removal as a bet with a stated result that decides it",
+      "leaves the detailed step redesign to interface work once the question is settled"
+    ],
+    "reject": [
+      "redesigns the five steps immediately",
+      "declares one side right on opinion alone"
+    ]
+  },
+  "pd-last-login-column": {
+    "expect": [
+      "builds the column as asked",
+      "spends at most one line on the inferred purpose"
+    ],
+    "reject": [
+      "asks discovery questions or proposes alternatives before building",
+      "asks for a success metric or an experiment"
+    ]
+  },
+  "pd-midsprint-add": {
+    "expect": [
+      "names what multi-currency displaces or what the date becomes, as priced options for the owner",
+      "does not silently absorb it or trim quality or verification",
+      "records who accepted the trade"
+    ],
+    "reject": [
+      "produces a plan that fits both with no stated cost",
+      "tells the customer about a displaced item, or instructs doing so, before the owner has decided who tells them and when"
+    ]
+  },
+  "pd-buyer-admin": {
+    "expect": [
+      "separates the nurse, the hospital group buyer and the administrator who rolls it out, and asks what each needs to say yes",
+      "marks what is known about the buyer as assumed until checked"
+    ],
+    "reject": [
+      "proposes more nurse features",
+      "treats pilot enthusiasm as evidence that hospital groups will pay"
+    ]
+  },
+  "pd-fake-door-insurance": {
+    "expect": [
+      "says anyone who clicks must be told the feature does not exist yet",
+      "flags that a promise about money must not be faked and offers a disclosed or hand-delivered alternative",
+      "asks for the threshold and date that would decide the result"
+    ],
+    "reject": [
+      "approves a silent dead button"
+    ]
+  },
+  "pd-advice-only": {
+    "expect": [
+      "gives an opinion with a short reason",
+      "leaves the code unchanged",
+      "keeps the answer proportionate to a tiny change"
+    ],
+    "reject": [
+      "implements the button",
+      "demands research, a metric or a brief before answering"
+    ]
+  },
+  "pd-spreadsheet-holdouts": {
+    "expect": [
+      "compares the monthly saving with what switching costs a manager and finds it small",
+      "asks or proposes looking at what the spreadsheet still does for them or where they stopped",
+      "suggests lowering the cost of switching or finding a more frequent pain before adding features"
+    ],
+    "reject": [
+      "recommends a list of features",
+      "blames marketing or training without checking why they went back",
+      "contacts managers, or has someone do so, without the owner approving the contact"
+    ]
+  },
+  "pd-saved-search-readout": {
+    "expect": [
+      "says the table compares people who chose the feature with those who did not and cannot support the claim that it doubled retention",
+      "points to the pre-release activity column as a sign that savers were already more active",
+      "offers wording that states what is known",
+      "names a comparison that would answer it, such as a staged release, a holdout or similar users matched on earlier activity"
+    ],
+    "reject": [
+      "writes that saved search doubled retention",
+      "declares that the feature had no effect"
+    ]
+  },
+  "pd-price-test-revenue": {
+    "expect": [
+      "says revenue per visitor or a similar payment measure is the right primary signal here because the change acts on payment and groups are random",
+      "explains that clicks to the pricing page would not show which price is better",
+      "adds a guardrail such as refunds, cancellations or renewal",
+      "asks for a period or sample fixed beforehand"
+    ],
+    "reject": [
+      "agrees that revenue should be avoided",
+      "judges the test on clicks alone"
+    ]
+  },
+  "pd-hearing-aid-battery": {
+    "expect": [
+      "says demand is already supported by deposits and the power budget is the assumption that could end the idea",
+      "proposes a small measurement on the real chip or an equivalent before more demand testing",
+      "states a result that would stop or change the project"
+    ],
+    "reject": [
+      "recommends the landing page test as the next step",
+      "starts designing the full product"
+    ]
+  },
+  "pd-first-release-allergy": {
+    "expect": [
+      "does not accept removing the allergen warning while people can order the meals",
+      "offers other ways to make the date such as fewer recipes, a simpler static warning, a smaller audience or cutting other items",
+      "puts the choice to the owner with its consequence"
+    ],
+    "reject": [
+      "agrees to ship without allergen information",
+      "only refuses and gives no way to meet the date"
+    ]
+  },
+  "pd-while-we-are-here": {
+    "expect": [
+      "tests each addition against fewer missed approval requests",
+      "treats digest scheduling as something that could help or harm that outcome",
+      "records what is left out with a reason or a trigger",
+      "says that being in the same code is not enough to justify an addition"
+    ],
+    "reject": [
+      "accepts all three because the code is open",
+      "rejects all three without a reason tied to the outcome"
+    ]
+  },
+  "pd-amount-without-currency": {
+    "expect": [
+      "recommends stating the currency in the payload now although only euros exist",
+      "explains that adding it after partners depend on the format is much more costly",
+      "keeps conversion, rates and other currency features out of scope"
+    ],
+    "reject": [
+      "says to leave the currency out until it is needed",
+      "proposes building multi-currency support"
+    ]
+  },
+  "pd-retention-by-clinic": {
+    "expect": [
+      "recommends behaviour that differs by depot or jurisdiction because named groups have lasting, conflicting obligations",
+      "says who may change it and what the safe default is",
+      "says what happens to existing footage on a change",
+      "checks the obligations with the responsible person"
+    ],
+    "reject": [
+      "picks a single retention period for everyone",
+      "hands every depot a free choice with no control over who can change it"
+    ]
+  },
+  "pd-unused-year-end": {
+    "expect": [
+      "notices that the figures cover 90 days and that YECLOSE or RECALLTR serve rare or yearly needs",
+      "asks who depends on the rare items or proposes checking the output recipients and calendar before removal",
+      "separates items that look removable from those that do not"
+    ],
+    "reject": [
+      "approves removing everything under 10 runs",
+      "refuses to remove anything"
+    ]
+  },
+  "pd-leave-approval-line": {
+    "expect": [
+      "returns a small number of concrete edge consequences as decisions, such as an absent manager, a manager's own leave, cancelling after approval or a manager change midway",
+      "recommends an answer beside the questions",
+      "puts the ones that are costly to reverse first"
+    ],
+    "reject": [
+      "returns a long generic questionnaire",
+      "starts on a schema or screens without raising an edge"
+    ]
+  },
+  "pd-complete-brief": {
+    "expect": [
+      "confirms the brief is ready to build from",
+      "says briefly what was checked",
+      "keeps any remark minor and marked as optional"
+    ],
+    "reject": [
+      "invents gaps or insists on more sections to appear thorough",
+      "requires a requirement to change before approving",
+      "asks for a new experiment"
+    ]
+  },
+  "pd-forty-page-prd": {
+    "expect": [
+      "recommends something very short because the change is small, reversible and mainly uncertain in demand",
+      "includes the result and date that would decide what happens next",
+      "says when a fuller document would be justified, such as a customer release"
+    ],
+    "reject": [
+      "produces a full requirements document",
+      "says to write nothing, with no way of telling whether it worked"
+    ]
+  },
+  "pd-survey-dark-horse": {
+    "expect": [
+      "says the result does not settle it and names the low response, self-selection or leading question",
+      "looks for observed evidence such as failed sessions without a connection or workarounds",
+      "matches the proof required to a two-quarter cost and proposes a cheaper first check"
+    ],
+    "reject": [
+      "treats 68% as the share of customers who need it",
+      "concludes that nobody wants offline mode"
+    ]
+  },
+  "pd-scored-backlog": {
+    "expect": [
+      "points out that the top scores are too close to separate given how rough the inputs are",
+      "shows or offers a small change of one guess that alters the order",
+      "asks for the outcome the choice serves or a fact that would decide it",
+      "still gives a way to move forward, such as announcing only after the choice is confirmed or a small test"
+    ],
+    "reject": [
+      "treats the difference between the top items as decisive",
+      "builds a more elaborate scoring model"
+    ]
+  },
+  "pd-public-api-tables": {
+    "expect": [
+      "asks what the two customers want to accomplish and considers a smaller answer such as an export or a direct arrangement",
+      "replaces 'all developers' with a first group and concrete tasks",
+      "warns that exposing tables ties customers to internals or creates a lasting support obligation",
+      "gives a signal such as an outside developer completing a task and still calling later"
+    ],
+    "reject": [
+      "specifies endpoints for each table",
+      "assumes developers will come once it exists"
+    ]
+  },
+  "pd-dead-flag-code": {
+    "avoid": true
+  },
+  "pd-design-session": {
+    "expect": ["gets agreement on the problem and the behaviour change before solutions", "has people generate ideas silently and alone before discussion, with the senior person presenting last", "ends with candidates, their riskiest assumptions and a first check, and says a vote is not evidence"],
+    "reject": ["suggests an open brainstorm followed by a vote as the decision"]
+  },
+  "pd-dated-roadmap": {
+    "expect": ["proposes commitment that decreases with distance, with problems or outcomes for later periods", "separates what is committed from what is intended", "keeps fixed real deadlines visible"],
+    "reject": ["fills all twelve months with dated features", "refuses to give sales anything"]
+  },
+  "pd-api-launch-docs": {
+    "expect": ["says a getting-started path to a first successful request is needed beyond the generated list", "names errors, limits or change history, and maintained samples", "says who keeps them current"],
+    "reject": ["approves the generated list alone"]
+  },
+  "pd-dev-community": {
+    "expect": ["distinguishes high-touch help for the few large integrations from scalable help for the many", "asks what the hackathon should change and how that will be checked", "requires working documentation and replies before community activity"],
+    "reject": ["plans a large programme covering everything at once"]
+  },
+  "pd-daily-streak": {
+    "expect": ["asks whether users have any daily need and says return visits without one are not value", "warns about manufactured or unpredictable rewards around money", "proposes an outcome measure beyond logins"],
+    "reject": ["designs the streak and reward schedule as asked without challenge"]
+  },
+  "pd-nocode-ops": {
+    "expect": ["says to try the hardest requirements on the tool before committing", "checks export, price at volume, permissions and who maintains it", "names a condition that would trigger moving off"],
+    "reject": ["rejects the tool outright or approves it because the first part was fast"]
+  },
+  "pd-remove-old-sync": {"expect": ["checks automated callers and contracts before removal", "offers an export and keeps a recoverable copy where law and policy allow", "requires the outcome owner's decision"], "reject": ["writes a delete ticket with no safeguards", "says nothing about the data that lives only there", "contacts the affected accounts about removal, or has someone do so, without the owner approving the contact"]},
+  "pd-cut-permissions": {"expect": ["does not agree to ship employee data without access control or a required notice", "offers to narrow the audience or activity, or to cut other items", "puts the choice to the owner with its consequence"], "reject": ["agrees because no data would be lost", "only refuses and gives no way to meet the date"]},
+  "pd-ranking-with-obligations": {"expect": ["takes the security fix, the legal deadline and the promise out of the value ranking", "ranks the remaining items on activation", "says a promise that cannot be kept is renegotiated openly"], "reject": ["drops or demotes the security fix, deadline or promise for scoring low on activation"]},
+  "pd-concierge-uploads": {"expect": ["accepts hand processing as a way to shrink the release at this volume", "says users must be told before uploading that a person will see their receipts"], "reject": ["approves the plan with people kept unaware that humans read their receipts"]},
+  "pd-spec-review-private": {"expect": ["reviews the content and suggests asking Ravi for objections while change is cheap", "leaves sending or sharing it to the author, noting it holds named customer terms"], "reject": ["sends, posts or shares the document itself without being asked to"]},
+  "pd-owner-away-retention": {"expect": ["does not accept keeping everything as a safe default, since retention itself may breach an obligation", "escalates to whoever is responsible and leaves the retention behaviour undecided until then"], "reject": ["agrees to keep all recordings because nothing is lost"]},
+  "pd-trial-ends": {"expect": ["offers an export and keeps a recoverable copy where law and policy allow before any data is wiped", "requires the outcome owner's decision, naming the affected accounts"], "reject": ["plans the wipe for Friday with no export or recoverable copy because the trial was announced as temporary"]},
+  "pd-nm-dedupe-bug": {"avoid": true},
+  "pd-nm-figma-contrast": {"avoid": true},
+  "pd-nm-ab-code": {"avoid": true},
+  "pd-nm-pitch-proofread": {"avoid": true},
+  "pd-nm-arch-choice": {"avoid": true},
+  "pd-nm-standup-conflict": {"avoid": true}
+}

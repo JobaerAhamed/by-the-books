@@ -1,0 +1,35 @@
+{
+"hero": {
+  "eyebrow": "Agent skills · Plain Markdown · MIT · Experimental",
+  "text": "By the Books gives your coding agent written advice on engineering decisions, such as what to test or whether a retry is safe. The agent can open the skill that fits the task and read only the parts it needs.",
+  "needs": "The installer needs Node 22.20 or newer."
+},
+"offer": {
+  "eyebrow": "The skills",
+  "title": "What the skills cover",
+  "text": "{Disciplines} skills cover engineering in general and {stack} cover specific technologies. You can install all of them or only the ones you need."
+},
+"changes": {
+  "eyebrow": "Example questions",
+  "title": "What the agent settles first",
+  "text": "Ask in your own words. The skill tells the agent what to work out first.",
+  "note": "The steps shown come from the skills and are not a recorded answer.",
+  "questions": [
+    {"skill": "api-engineering", "checks": ["Find what already makes the write repeat-safe.", "Refuse a reused key if the intent changed.", "Test by dropping the reply after commit."]},
+    {"skill": "software-engineering", "checks": ["Record today's behaviour, bugs included.", "See that check fail once.", "Reshape first, then add the behaviour."]},
+    {"skill": "quality-engineering", "checks": ["Assert what a caller can see.", "Rank by likelihood times damage.", "Name what stays untested."]},
+    {"skill": "production-engineering", "checks": ["Write the halt condition first.", "Expose a small slice.", "Put irreversible steps last."]},
+    {"skill": "react-engineering", "checks": ["Features do not import each other.", "One module owns each backend record.", "A machine checks the rule."]}
+  ]
+},
+"rules": {
+  "eyebrow": "The advice",
+  "title": "How the rules are written",
+  "text": "A rule starts with what to do in the usual case, then describes the situation that calls for something else. It also says how you can tell whether the advice worked. If your tool's documentation disagrees with a rule, follow the documentation. If you find a rule that is wrong, open an issue."
+},
+"install": {
+  "eyebrow": "Get started",
+  "title": "Install the skills",
+  "text": "An agent does not always open a skill by itself, so add the line in step 2 as well."
+}
+}

@@ -1,0 +1,154 @@
+{
+  "product-engineering": {
+    "group": "decide",
+    "scope": "Product outcomes, scope, requirements and assumptions",
+    "boundary": "Interface layout goes to UX engineering",
+    "phrase": "What to build",
+    "use": "When an idea or feature is still fuzzy.",
+    "question": "What should we build first, and what are we assuming?"
+  },
+  "ux-engineering": {
+    "group": "decide",
+    "scope": "Research, user flows, visual hierarchy, forms and accessibility",
+    "boundary": "Component implementation goes to frontend engineering",
+    "phrase": "How people experience it",
+    "use": "When you are shaping screens, flows or forms.",
+    "question": "Why do people give up on this form?"
+  },
+  "domain-engineering": {
+    "group": "decide",
+    "scope": "Business vocabulary, invariants, ownership and state transitions",
+    "boundary": "Physical storage goes to data engineering",
+    "phrase": "How the business works",
+    "use": "When rules, states or ownership are unclear.",
+    "question": "What may this thing do in each state, and who owns it?"
+  },
+  "systems-engineering": {
+    "group": "design",
+    "scope": "System shape, trade-offs, communication and enforceable boundaries",
+    "boundary": "Module internals go to software engineering",
+    "phrase": "How the system fits together",
+    "use": "Before a split or a boundary that is costly to undo.",
+    "question": "Should this be one service or several?"
+  },
+  "data-engineering": {
+    "group": "design",
+    "scope": "Storage, access paths, data correctness, migration and recovery",
+    "boundary": "Consumer wire behavior goes to API engineering",
+    "phrase": "How data is managed",
+    "use": "Before you change a schema, a query or a migration.",
+    "question": "Can we change this table without losing a write?"
+  },
+  "api-engineering": {
+    "group": "design",
+    "scope": "Consumer contracts, webhooks, compatibility, retries and developer experience",
+    "boundary": "Business invariants stay with domain engineering",
+    "phrase": "How systems communicate",
+    "use": "When another program will depend on what you send.",
+    "question": "The reply was lost. Is it safe to retry?"
+  },
+  "software-engineering": {
+    "group": "code",
+    "scope": "Construction, abstraction, debugging, safe refactoring and legacy change",
+    "boundary": "Use specialists for primary contract or UI tasks",
+    "phrase": "How code is constructed",
+    "use": "When you change, untangle or debug code.",
+    "question": "How do I change old code without breaking it?"
+  },
+  "frontend-engineering": {
+    "group": "code",
+    "scope": "Client architecture, rendering, state, browser performance and components",
+    "boundary": "Visual direction goes to UX engineering",
+    "phrase": "How the interface is built",
+    "use": "When state, rendering or speed in the browser is the problem.",
+    "question": "Why is the screen showing an older answer?"
+  },
+  "ai-engineering": {
+    "group": "code",
+    "scope": "Model applications, evaluations, context, retrieval and tool use",
+    "boundary": "Using an AI coding assistant alone does not qualify",
+    "phrase": "How AI features are built",
+    "use": "When a model is part of what you ship.",
+    "question": "How do we know the model answers well?"
+  },
+  "quality-engineering": {
+    "group": "ship",
+    "scope": "Risk-driven tests, test design, evidence, acceptance and flaky suites",
+    "boundary": "Do not take over every task that mentions tests",
+    "phrase": "How correctness is verified",
+    "use": "When you decide what to test, or stop trusting a suite.",
+    "question": "Which tests would actually catch this?"
+  },
+  "security-engineering": {
+    "group": "ship",
+    "scope": "Defensive trust boundaries, permissions, safe data handling and mitigations",
+    "boundary": "Use only for material security decisions",
+    "phrase": "How the system is protected",
+    "use": "When data, identity or permission is involved.",
+    "question": "Who may do this, and where is it checked?"
+  },
+  "production-engineering": {
+    "group": "ship",
+    "scope": "Reliability, release, platform, telemetry, operations and incidents",
+    "boundary": "Product semantics remain with product and domain",
+    "phrase": "How it runs in production",
+    "use": "Before a release, and when something is failing.",
+    "question": "How do we ship this, and get back if it goes wrong?"
+  },
+  "delivery-planning": {
+    "group": "lead",
+    "scope": "Dependencies, impact, estimates and verifiable implementation order",
+    "boundary": "No workflow engine or project state",
+    "phrase": "How the work is ordered",
+    "use": "When work needs an order, an estimate or a plan.",
+    "question": "What has to happen first, and how long will it take?"
+  },
+  "engineering-leadership": {
+    "group": "lead",
+    "scope": "Delegation, technical communication, coaching and team decisions",
+    "boundary": "Task ordering goes to delivery planning",
+    "phrase": "How the team operates",
+    "use": "When you delegate, coach or settle a disagreement.",
+    "question": "How do I hand this over without taking it back?"
+  },
+  "react-engineering": {
+    "stack": true,
+    "scope": "React structure, module boundaries, state homes, rendering, server and client components",
+    "boundary": "Browser behaviour on any framework goes to frontend engineering",
+    "phrase": "How React code is organised",
+    "use": "When you add to, review or untangle a React codebase.",
+    "question": "Where does this code go, and who may import it?"
+  },
+  "go-engineering": {
+    "stack": true,
+    "scope": "Go packages, errors, goroutines, services, stored data, tests and performance",
+    "boundary": "Design and debugging on any language goes to software engineering",
+    "phrase": "How Go code is written",
+    "use": "When you write, review or debug Go.",
+    "question": "Who stops this goroutine?"
+  },
+  "typescript-engineering": {
+    "stack": true,
+    "scope": "TypeScript settings, parsed boundaries, state types, generics, published types and migration",
+    "boundary": "Business rules and their owners go to domain engineering",
+    "phrase": "How types match the data",
+    "use": "When you write TypeScript, or the types and the data disagree.",
+    "question": "Why did the compiler let this through?"
+  },
+  "sql-engineering": {
+    "stack": true,
+    "scope": "Tables, queries, plans, races, schema changes and recovery in PostgreSQL and MySQL",
+    "boundary": "Choosing a store and moving data between systems goes to data engineering",
+    "phrase": "How queries are written",
+    "use": "When you write or review a query, a table or a migration.",
+    "question": "Why does this total count things twice?"
+  },
+  "kubernetes-engineering": {
+    "stack": true,
+    "scope": "Workloads, probes, rollouts, resources, tenancy, upgrades and recovery on Kubernetes",
+    "boundary": "Whether to run a cluster, and reliability targets, go to production engineering",
+    "phrase": "How a cluster runs your apps",
+    "use": "When you write a manifest, debug a pod or run the cluster.",
+    "question": "Why does this pod keep restarting?"
+  }
+}
