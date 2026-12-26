@@ -101,7 +101,7 @@ Do not unpack over an old folder, which can leave references the new version no 
 
 ## Known gaps
 
-- No release is published. The archive steps were run only on archives built locally.
+- The archive steps were run only on archives built locally.
 - Commands that read from GitHub read its default branch.
 - `sha256sum --ignore-missing` is the GNU form. The command for other systems is not verified.
 - The repository installer was run on Linux only.
