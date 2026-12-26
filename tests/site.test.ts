@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { test } from 'node:test';
 import vm from 'node:vm';
-import { checkPaths, renderSite, REPO, syncSite } from '../tools/site.ts';
+import { checkPaths, OWNERSHIP, renderSite, REPO, syncSite } from '../tools/site.ts';
 import { contrastTable, needs, parseTokens } from '../tools/site/contrast.ts';
 import { SECTIONS } from '../tools/site/guide.ts';
 import { SITE_URL } from '../tools/site/layout.ts';
@@ -19,7 +19,7 @@ const read = (file: string) => fs.readFileSync(file, 'utf8');
 
 const outputs = renderSite(process.cwd());
 const text = (rel: string) => String(outputs.get(rel) ?? assert.fail(`no ${rel}`));
-const pages = [...outputs.keys()].filter((f) => f.endsWith('.html'));
+const pages = [...outputs.keys()].filter((f) => f.endsWith('.html') && f !== `site/${OWNERSHIP}`);
 const index = JSON.parse(read('skills/index.json')) as { skills: { name: string; files: { path: string }[] }[] };
 const references = index.skills.flatMap((s) => s.files.filter((f) => f.path !== 'SKILL.md').map((f) => refRoute(s, { slug: f.path.slice('references/'.length, -3) })));
 

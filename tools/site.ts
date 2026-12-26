@@ -29,6 +29,8 @@ import { searchIndex } from './site/search.ts';
 export { REPO };
 
 const BRAND = 'docs/brand';
+/** Proves to Google Search Console who owns the site. Verification lapses if the file goes. It is not a page. */
+export const OWNERSHIP = 'googlec83694e4ea9ea054.html';
 const MODULE = path.join(path.dirname(fileURLToPath(import.meta.url)), 'site');
 /** 404.html is served at any depth, so it alone needs to know where the site lives. */
 const DEFAULT_404_BASE = `/${REPO.split('/').pop()}/`;
@@ -400,6 +402,7 @@ export function renderSite(root: string, options: Options = {}): Outputs {
   put('site/site.webmanifest', manifest(theme.light));
   put('site/sitemap.xml', sitemap(pages));
   put('site/robots.txt', robots());
+  put(`site/${OWNERSHIP}`, `google-site-verification: ${OWNERSHIP}`);
   const inWords = (list: Doc[]) => list.map((d) => ({ route: d.route, title: d.page!.title, text: wordsFor(d) ?? d.page!.lead }));
   put(
     'site/llms.txt',
@@ -452,7 +455,7 @@ export function syncSite(root: string, write: boolean, options: Options = {}): D
 /** Writes site/ and reports it. */
 export function site(root: string, options: Options = {}): number {
   syncSite(root, true, options);
-  console.log(`Site OK · ${walk(root, 'site', []).filter((f) => f.endsWith('.html')).length} pages`);
+  console.log(`Site OK · ${walk(root, 'site', []).filter((f) => f.endsWith('.html') && !f.endsWith(OWNERSHIP)).length} pages`);
   return 0;
 }
 
